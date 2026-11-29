@@ -139,42 +139,6 @@
       };
     };
   };
-  ebox = {
-    pname = "ebox";
-    version = "9baded8603d678e884381fb38e560e2bb062772d";
-    src = fetchFromGitHub {
-      owner = "emacs-taf";
-      repo = "ebox";
-      rev = "9baded8603d678e884381fb38e560e2bb062772d";
-      fetchSubmodules = false;
-      sha256 = "sha256-M6QkY6Rof55aj5yMj5hWlvl6Om82hqm6ircvChPTqus=";
-    };
-    date = "20261128";
-  };
-  ecss = {
-    pname = "ecss";
-    version = "9e0d74513435f710938289d860f09d84b9c33540";
-    src = fetchFromGitHub {
-      owner = "emacs-taf";
-      repo = "ecss";
-      rev = "9e0d74513435f710938289d860f09d84b9c33540";
-      fetchSubmodules = false;
-      sha256 = "sha256-LFgGuN+DM/mEIDDYaEkrlNGkVPpr2+fMvyaBRLAp1bQ=";
-    };
-    date = "20261128";
-  };
-  ekp = {
-    pname = "ekp";
-    version = "5c01ebc5ead31a6ec3f3c6379b0f482ea3d69afa";
-    src = fetchFromGitHub {
-      owner = "emacs-taf";
-      repo = "ekp";
-      rev = "5c01ebc5ead31a6ec3f3c6379b0f482ea3d69afa";
-      fetchSubmodules = false;
-      sha256 = "sha256-mVb6WvtFOz2KqutXcH6phx10yvD7LTAUFWb6qIz7I78=";
-    };
-    date = "20261128";
-  };
   elog = {
     pname = "elog";
     version = "357781d50a05e90a31dc93d38bb3ba0949500602";
@@ -189,17 +153,17 @@
   };
   emacs-reader = {
     pname = "emacs-reader";
-    version = "00da02285e7606d890e3ebaab3c3e2895703371b";
+    version = "7da7e24e3e44cf14d892c387b3bddaec48f63d5b";
     src = fetchgit {
       url = "https://codeberg.org/MonadicSheep/emureader";
-      rev = "00da02285e7606d890e3ebaab3c3e2895703371b";
+      rev = "7da7e24e3e44cf14d892c387b3bddaec48f63d5b";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-Jm7jbHU+WikvY9OiS8owelJnQRbOQQsV3NU0WdWm5nE=";
+      sha256 = "sha256-w/CfmlKZ+4jg4O+W1p5B8MJ/ZRknszcHmzD+cJf/BA0=";
     };
-    date = "20261126";
+    date = "20261128";
   };
   "emacs30.ns-mac-input-source" = {
     pname = "emacs30.ns-mac-input-source";
@@ -211,84 +175,102 @@
   };
   "emacs30.role-patch" = {
     pname = "emacs30.role-patch";
-    version = "a71a8c148c3b64f68d2b48f9dff64586fc1c97ec";
+    version = "f5ffec406bc77eb5c0dd626aa355b2ee408e10da";
     src = fetchurl {
-      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/a71a8c148c3b64f68d2b48f9dff64586fc1c97ec/patches/emacs-28/fix-window-role.patch";
+      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/f5ffec406bc77eb5c0dd626aa355b2ee408e10da/patches/emacs-28/fix-window-role.patch";
       sha256 = "sha256-H4Qj6n5uZsmsbdjjexGZctqhJk3gAXKiSnmnEO/LgTA=";
     };
-    date = "2026-11-27";
+    date = "2026-11-28";
   };
   "emacs30.round-undecorated-frame" = {
     pname = "emacs30.round-undecorated-frame";
-    version = "a71a8c148c3b64f68d2b48f9dff64586fc1c97ec";
+    version = "f5ffec406bc77eb5c0dd626aa355b2ee408e10da";
     src = fetchurl {
-      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/a71a8c148c3b64f68d2b48f9dff64586fc1c97ec/patches/emacs-30/round-undecorated-frame.patch";
+      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/f5ffec406bc77eb5c0dd626aa355b2ee408e10da/patches/emacs-30/round-undecorated-frame.patch";
       sha256 = "sha256-fjnmlM6dylDbcsCb5ELBJ40ZANacJALyiXQq6ujqTD4=";
     };
-    date = "2026-11-27";
+    date = "2026-11-28";
   };
   "emacs30.system-appearance" = {
     pname = "emacs30.system-appearance";
-    version = "a71a8c148c3b64f68d2b48f9dff64586fc1c97ec";
+    version = "f5ffec406bc77eb5c0dd626aa355b2ee408e10da";
     src = fetchurl {
-      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/a71a8c148c3b64f68d2b48f9dff64586fc1c97ec/patches/emacs-30/system-appearance.patch";
+      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/f5ffec406bc77eb5c0dd626aa355b2ee408e10da/patches/emacs-30/system-appearance.patch";
       sha256 = "sha256-nrPOgGQAJb/5brrrWJNDARY2jWNJ9OsMtO+LPVhHfbY=";
     };
-    date = "2026-11-27";
+    date = "2026-11-28";
+  };
+  "emacs31.fix-ns-x-colors" = {
+    pname = "emacs31.fix-ns-x-colors";
+    version = "f5ffec406bc77eb5c0dd626aa355b2ee408e10da";
+    src = fetchurl {
+      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/f5ffec406bc77eb5c0dd626aa355b2ee408e10da/patches/emacs-31/fix-ns-x-colors.patch";
+      sha256 = "sha256-nl0+JqjTiNOgALaX1YJ2lkXKk61Ze0ETdE3rpLiai54=";
+    };
+    date = "2026-11-28";
   };
   "emacs31.ns-mac-input-source" = {
     pname = "emacs31.ns-mac-input-source";
-    version = "a07e8631143b43f03fb495790137012996ef21fc";
+    version = "f2dd4d2da8cb048bda444c305586fe773b74a813";
     src = fetchurl {
-      url = "https://github.com/LuciusChen/.emacs.d/raw/a07e8631143b43f03fb495790137012996ef21fc/scripts/macos/patches/emacs-31/ns-mac-input-source.patch";
+      url = "https://github.com/LuciusChen/.emacs.d/raw/f2dd4d2da8cb048bda444c305586fe773b74a813/scripts/macos/patches/emacs-31/ns-mac-input-source.patch";
       sha256 = "sha256-mf77qesHJXQ6kBzZXg3rV1GT4dJYCUy1bMusN62g/6I=";
     };
-    date = "2026-11-27";
+    date = "2026-11-29";
   };
   "emacs31.round-undecorated-frame" = {
     pname = "emacs31.round-undecorated-frame";
-    version = "a71a8c148c3b64f68d2b48f9dff64586fc1c97ec";
+    version = "f5ffec406bc77eb5c0dd626aa355b2ee408e10da";
     src = fetchurl {
-      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/a71a8c148c3b64f68d2b48f9dff64586fc1c97ec/patches/emacs-31/round-undecorated-frame.patch";
+      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/f5ffec406bc77eb5c0dd626aa355b2ee408e10da/patches/emacs-31/round-undecorated-frame.patch";
       sha256 = "sha256-yUMKHq2B4xOz0od/9vgET7KUQe7MfMQgAFFdfI7GOA8=";
     };
-    date = "2026-11-27";
+    date = "2026-11-28";
   };
   "emacs31.system-appearance" = {
     pname = "emacs31.system-appearance";
-    version = "a71a8c148c3b64f68d2b48f9dff64586fc1c97ec";
+    version = "f5ffec406bc77eb5c0dd626aa355b2ee408e10da";
     src = fetchurl {
-      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/a71a8c148c3b64f68d2b48f9dff64586fc1c97ec/patches/emacs-31/system-appearance.patch";
+      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/f5ffec406bc77eb5c0dd626aa355b2ee408e10da/patches/emacs-31/system-appearance.patch";
       sha256 = "sha256-Uyg1A9te0oh+nXM7qq+A8sgQ5mjngumIvaWFWgsevrQ=";
     };
-    date = "2026-11-27";
+    date = "2026-11-28";
+  };
+  "emacs32.fix-ns-x-colors" = {
+    pname = "emacs32.fix-ns-x-colors";
+    version = "f5ffec406bc77eb5c0dd626aa355b2ee408e10da";
+    src = fetchurl {
+      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/f5ffec406bc77eb5c0dd626aa355b2ee408e10da/patches/emacs-31/fix-ns-x-colors.patch";
+      sha256 = "sha256-nl0+JqjTiNOgALaX1YJ2lkXKk61Ze0ETdE3rpLiai54=";
+    };
+    date = "2026-11-28";
   };
   "emacs32.ns-mac-input-source" = {
     pname = "emacs32.ns-mac-input-source";
-    version = "a07e8631143b43f03fb495790137012996ef21fc";
+    version = "f2dd4d2da8cb048bda444c305586fe773b74a813";
     src = fetchurl {
-      url = "https://github.com/LuciusChen/.emacs.d/raw/a07e8631143b43f03fb495790137012996ef21fc/scripts/macos/patches/emacs-32/ns-mac-input-source.patch";
+      url = "https://github.com/LuciusChen/.emacs.d/raw/f2dd4d2da8cb048bda444c305586fe773b74a813/scripts/macos/patches/emacs-32/ns-mac-input-source.patch";
       sha256 = "sha256-cYtdtNFE/D73ust2oh34/8O9aA9PNvmrmvIMJiIV7gk=";
     };
-    date = "2026-11-27";
+    date = "2026-11-29";
   };
   "emacs32.round-undecorated-frame" = {
     pname = "emacs32.round-undecorated-frame";
-    version = "a71a8c148c3b64f68d2b48f9dff64586fc1c97ec";
+    version = "f5ffec406bc77eb5c0dd626aa355b2ee408e10da";
     src = fetchurl {
-      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/a71a8c148c3b64f68d2b48f9dff64586fc1c97ec/patches/emacs-31/round-undecorated-frame.patch";
+      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/f5ffec406bc77eb5c0dd626aa355b2ee408e10da/patches/emacs-31/round-undecorated-frame.patch";
       sha256 = "sha256-yUMKHq2B4xOz0od/9vgET7KUQe7MfMQgAFFdfI7GOA8=";
     };
-    date = "2026-11-27";
+    date = "2026-11-28";
   };
   "emacs32.system-appearance" = {
     pname = "emacs32.system-appearance";
-    version = "a71a8c148c3b64f68d2b48f9dff64586fc1c97ec";
+    version = "f5ffec406bc77eb5c0dd626aa355b2ee408e10da";
     src = fetchurl {
-      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/a71a8c148c3b64f68d2b48f9dff64586fc1c97ec/patches/emacs-31/system-appearance.patch";
+      url = "https://github.com/d12frosted/homebrew-emacs-plus/raw/f5ffec406bc77eb5c0dd626aa355b2ee408e10da/patches/emacs-31/system-appearance.patch";
       sha256 = "sha256-Uyg1A9te0oh+nXM7qq+A8sgQ5mjngumIvaWFWgsevrQ=";
     };
-    date = "2026-11-27";
+    date = "2026-11-28";
   };
   emacsclient = {
     pname = "emacsclient";
@@ -313,49 +295,13 @@
   };
   etaf = {
     pname = "etaf";
-    version = "9c6d40bdc8000f74e6e3ce79958e7ab0ca59139c";
+    version = "ddff728653010f023f79421e59f46cd95c94fd31";
     src = fetchFromGitHub {
       owner = "emacs-taf";
       repo = "etaf";
-      rev = "9c6d40bdc8000f74e6e3ce79958e7ab0ca59139c";
+      rev = "ddff728653010f023f79421e59f46cd95c94fd31";
       fetchSubmodules = false;
-      sha256 = "sha256-FEmUCuf9W9uAnkbd/0+Kk5QUZ7rb//Svv0aJaXSWKT8=";
-    };
-    date = "20261128";
-  };
-  etaf-db = {
-    pname = "etaf-db";
-    version = "42138a2cd4d00c9d47dafa256f73c11d8ade7123";
-    src = fetchFromGitHub {
-      owner = "emacs-taf";
-      repo = "etaf-db";
-      rev = "42138a2cd4d00c9d47dafa256f73c11d8ade7123";
-      fetchSubmodules = false;
-      sha256 = "sha256-RtrQUkySI8yXF3lvsOeInd91Uc3NgCU1IcVNs5mKw/4=";
-    };
-    date = "20261128";
-  };
-  etaf-posframe = {
-    pname = "etaf-posframe";
-    version = "02c8b87568b855d09bfe9075c51732bfa060ecee";
-    src = fetchFromGitHub {
-      owner = "emacs-taf";
-      repo = "etaf-posframe";
-      rev = "02c8b87568b855d09bfe9075c51732bfa060ecee";
-      fetchSubmodules = false;
-      sha256 = "sha256-+mTpWrJZeckO3u5ptoB2znnchwr8qqhKvLZvsxKOKio=";
-    };
-    date = "20261128";
-  };
-  etaf-ui = {
-    pname = "etaf-ui";
-    version = "f7d3dd2bb7069886b3472705fc60e2618768f236";
-    src = fetchFromGitHub {
-      owner = "emacs-taf";
-      repo = "etaf-ui";
-      rev = "f7d3dd2bb7069886b3472705fc60e2618768f236";
-      fetchSubmodules = false;
-      sha256 = "sha256-FOhLOa3KTNqmf3xdwD6yxevMe9AnOvonvz7ABjwh4Ls=";
+      sha256 = "sha256-ayQAVu2vLISDbu9qeo94PdBFj7+IqT2XzaHCHVC8MzA=";
     };
     date = "20261128";
   };
@@ -417,13 +363,13 @@
   };
   go-musicfox = {
     pname = "go-musicfox";
-    version = "v5.1.1";
+    version = "v5.2.0";
     src = fetchFromGitHub {
       owner = "go-musicfox";
       repo = "go-musicfox";
-      rev = "v5.1.1";
+      rev = "v5.2.0";
       fetchSubmodules = false;
-      sha256 = "sha256-BTIT9vXD9xv1TQsVDovOMS0BhggsAo1pf2DVfIr9MY4=";
+      sha256 = "sha256-MKIFIc3v6T/N83XiH0GyWwqGk/tEve7wADPsf9L9zdk=";
     };
   };
   httpx = {
@@ -439,16 +385,16 @@
   };
   jcode = {
     pname = "jcode";
-    version = "v1.1.2";
+    version = "v1.1.7";
     src = fetchFromGitHub {
       owner = "1jehuang";
       repo = "jcode";
-      rev = "v1.1.2";
+      rev = "v1.1.7";
       fetchSubmodules = false;
-      sha256 = "sha256-HcTzHdLXFKI5Cfo1kwfLds2JAvYVumG5obH/4r7pG/M=";
+      sha256 = "sha256-c0FUu6NDwNFBN2jdRsilulLx0nR7r2/5pkxvTXVPIik=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-HcTzHdLXFKI5Cfo1kwfLds2JAvYVumG5obH_4r7pG_M=/Cargo.lock";
+      lockFile = ./. + "/sha256-c0FUu6NDwNFBN2jdRsilulLx0nR7r2_5pkxvTXVPIik=/Cargo.lock";
       outputHashes = {
         "agentgrep-0.2.0" = "sha256-e8g+tFbrCygxqZHhsZzo7dTdVI/rCGR0qIZp4IzouGs=";
         "mermaid-rs-renderer-0.3.1" = "sha256-uekh1vJ19dAPP7+4PiqSlJizApZLpDhBWBoyN+fgS9s=";
@@ -726,15 +672,15 @@
   };
   pyfreeproxy = {
     pname = "pyfreeproxy";
-    version = "8207de880cdc38406a520c907ec980313492d3fb";
+    version = "6ecb3320ce0aa944242cbb9ddde0d11c0c200b2e";
     src = fetchFromGitHub {
       owner = "CharlesPikachu";
       repo = "freeproxy";
-      rev = "8207de880cdc38406a520c907ec980313492d3fb";
+      rev = "6ecb3320ce0aa944242cbb9ddde0d11c0c200b2e";
       fetchSubmodules = false;
-      sha256 = "sha256-oarj7QnfKjIeduaccz7HLpTgoboU99Zxbl7HJ5pO0Rs=";
+      sha256 = "sha256-JLPOMycbH1MwcyVR1/WbPkuE835SuHU/0o1arhFcjss=";
     };
-    date = "20261127";
+    date = "20261128";
   };
   rime-frost = {
     pname = "rime-frost";
@@ -863,13 +809,13 @@
   };
   yabai = {
     pname = "yabai";
-    version = "v7.3.6";
+    version = "v7.3.7";
     src = fetchFromGitHub {
       owner = "Christian-SC26";
       repo = "yabai";
-      rev = "v7.3.6";
+      rev = "v7.3.7";
       fetchSubmodules = false;
-      sha256 = "sha256-DwZ/F/YvOZwSLJptt29gw8t5hOtumd+k52jHMJZErBM=";
+      sha256 = "sha256-8N16sWWtGcNVq9UWVJINWva9V3xB2VpY6sIxh/vnS2s=";
     };
   };
   yabai-zsh-completions = {
