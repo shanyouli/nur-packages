@@ -91,6 +91,7 @@ let
         pname = name;
         ename = name;
         inherit (source) version src;
+        sourceRoot = "source/packages/${name}";
         packageRequires =
           map (dependency: packages.${dependency}) packageDependencies.${name}
           ++ lib.optional (name == "etaf-posframe") posframe;
@@ -104,11 +105,11 @@ let
       // lib.optionalAttrs (name == "ekp" && hasPortableNativeBuild) {
         nativeBuildInputs = [ gnumake ];
         postBuild = ''
-          make -C packages/ekp/native PROFILE=portable CC="$CC" EMACS_INCLUDE="${emacs}/include"
+          make -C native PROFILE=portable CC="$CC" EMACS_INCLUDE="${emacs}/include"
         '';
         postInstall = ''
           for pkgdir in $out/share/emacs/site-lisp/elpa/ekp-*/; do
-            install -Dm444 packages/ekp/native/ekp${stdenv.hostPlatform.extensions.sharedLibrary} "$pkgdir/native/ekp${stdenv.hostPlatform.extensions.sharedLibrary}"
+            install -Dm444 native/ekp${stdenv.hostPlatform.extensions.sharedLibrary} "$pkgdir/native/ekp${stdenv.hostPlatform.extensions.sharedLibrary}"
           done
         '';
       }
