@@ -24,6 +24,7 @@ let
     "etaf-highlight"
     "etaf-translate"
     "etaf-export"
+    "etaf-doc"
     "etaf-manual"
   ];
   hasPortableNativeBuild = stdenv.hostPlatform.isLinux || stdenv.hostPlatform.isDarwin;
@@ -79,9 +80,14 @@ let
       "etaf-ui"
       "ebox"
     ];
+    etaf-doc = [
+      "etaf"
+      "etaf-ui"
+    ];
     etaf-manual = [
       "etaf"
       "etaf-ui"
+      "etaf-doc"
     ];
   };
   buildPackage =
