@@ -189,7 +189,7 @@ jobs:
           exit 1
           SCRIPT
           chmod +x "$RUNNER_TEMP/push-retry.sh"
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
         with:
           # FIXME: https://github.com/NixOS/nix/issues/9889
           extra_nix_config: |
