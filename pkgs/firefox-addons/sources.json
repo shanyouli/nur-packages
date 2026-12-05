@@ -66,9 +66,9 @@
     "pname": "immersive-translate"
   },
   "darkreader": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5216111/darkreader-4.9.135.xpi",
-    "version": "4.9.135",
-    "sha256": "1r6ww9bifbsxfg826hrcp7ai2n5wpwy2sfnkbrzqasfcss8lbvdz",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5348824/darkreader-4.9.136.xpi",
+    "version": "4.9.136",
+    "sha256": "0305q7qglz851vkc8nysjw4lpf74p6qs0f85890bqz9fc482j1jn",
     "pname": "darkreader"
   },
   "chrome-mask": {
