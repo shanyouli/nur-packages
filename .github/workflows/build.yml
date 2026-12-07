@@ -158,6 +158,19 @@ jobs:
         authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'
     - name: Check evaluation
       run: nix flake show
+    - name: Pre-generate Emacs color file
+      if: runner.os == 'macOS'
+      shell: bash
+      run: |
+        mkdir -p "$HOME/Library/Colors"
+        emacs_bin="$(command -v emacs || true)"
+        if [[ -z "$emacs_bin" ]]; then
+          brew install --cask emacs-app
+          emacs_bin="/Applications/Emacs.app/Contents/MacOS/Emacs"
+        fi
+        "$emacs_bin" --batch --eval "(progn (require 'ns-win) (ns-list-colors))"
+        test -s "$HOME/Library/Colors/Emacs.clr"
+        chmod 644 "$HOME/Library/Colors/Emacs.clr"
     - name: Build nix packages
       run: nix run .#ci
       timeout-minutes: 240
