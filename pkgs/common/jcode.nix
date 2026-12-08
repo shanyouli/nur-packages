@@ -6,6 +6,7 @@
   openssl,
   stdenv,
   apple-sdk,
+  aws-lc,
 }:
 rustPlatform.buildRustPackage rec {
   inherit (source) pname version src;
@@ -14,7 +15,11 @@ rustPlatform.buildRustPackage rec {
     pkg-config
   ];
   doCheck = false;
-  buildInputs = [ openssl ] ++ lib.optionals stdenv.isDarwin [ apple-sdk ];
+  buildInputs = [
+    openssl
+    aws-lc
+  ]
+  ++ lib.optionals stdenv.isDarwin [ apple-sdk ];
   cargoLock = source.cargoLock."Cargo.lock";
   meta = with lib; {
     description = "Coding Agent Harness";
