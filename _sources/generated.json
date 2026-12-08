@@ -99,7 +99,7 @@
     "cc-switch": {
         "cargoLock": {
             "./src-tauri/Cargo.lock": [
-                "sha256-ozJX+Nm8hFka+PuJ50odmUGylA4sDIbnlNrayNUHUBc=/./src-tauri/Cargo.lock",
+                "sha256-jLryC2oxM0O3gQqVVReFgPVlE2hfxXzdbWrxNO5DO2Q=/./src-tauri/Cargo.lock",
                 {}
             ]
         },
@@ -115,12 +115,12 @@
             "name": null,
             "owner": "SaladDay",
             "repo": "cc-switch-cli",
-            "rev": "v5.12.0",
-            "sha256": "sha256-ozJX+Nm8hFka+PuJ50odmUGylA4sDIbnlNrayNUHUBc=",
+            "rev": "v5.12.1",
+            "sha256": "sha256-jLryC2oxM0O3gQqVVReFgPVlE2hfxXzdbWrxNO5DO2Q=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v5.12.0"
+        "version": "v5.12.1"
     },
     "clash2singbox": {
         "cargoLock": null,
@@ -249,7 +249,7 @@
     },
     "emacs-reader": {
         "cargoLock": null,
-        "date": "20261207",
+        "date": "20261208",
         "extract": null,
         "name": "emacs-reader",
         "passthru": null,
@@ -259,13 +259,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "0bb4a4058c0b7bb47a3887875cd856e2aab2ba57",
-            "sha256": "sha256-rJbf1tgFikZSaurcHdsb5+KmKm8JNCxJrAkqkArAAQY=",
+            "rev": "6340eb96122deb4b5d42d79f2cc77bce6779e090",
+            "sha256": "sha256-giF32Uq95sMrNpiwUn6k/p29aOLOEpgTflDQqROoZW4=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://codeberg.org/MonadicSheep/emureader"
         },
-        "version": "0bb4a4058c0b7bb47a3887875cd856e2aab2ba57"
+        "version": "6340eb96122deb4b5d42d79f2cc77bce6779e090"
     },
     "emacs30.ns-mac-input-source": {
         "cargoLock": null,
@@ -463,8 +463,13 @@
         "version": "917f2f2694019d534098f5e2e365b5f6e5ddbd37"
     },
     "emt": {
-        "cargoLock": null,
-        "date": "20260616",
+        "cargoLock": {
+            "module/Cargo.lock": [
+                "sha256-Ysre7OsQTH54EFEDKhSXP7XDtxjTrgm+HlI4YGKEIm0=/module/Cargo.lock",
+                {}
+            ]
+        },
+        "date": null,
         "extract": null,
         "name": "emt",
         "passthru": null,
@@ -474,14 +479,14 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "owner": "roife",
+            "owner": "LuciusChen",
             "repo": "emt",
-            "rev": "a7f68cef086ce9b2f3477d572add60ba28e54b1d",
-            "sha256": "sha256-nAVLHoPKP9nIO3ZgSPQ87lh6UTzph4+JPqEbogXrRVQ=",
+            "rev": "v0.12.0",
+            "sha256": "sha256-Ysre7OsQTH54EFEDKhSXP7XDtxjTrgm+HlI4YGKEIm0=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "a7f68cef086ce9b2f3477d572add60ba28e54b1d"
+        "version": "v0.12.0"
     },
     "etaf": {
         "cargoLock": null,
@@ -503,34 +508,6 @@
             "type": "github"
         },
         "version": "8f6214ddf715359dff5cd11d8c502cf9b299d18a"
-    },
-    "ewt-rs": {
-        "cargoLock": {
-            "Cargo.lock": [
-                "sha256-i8886lu0KZpjfD35X0A7zitUSld+mCbz5uI7+nFvnZ4=/Cargo.lock",
-                {
-                    "rust_icu_common-5.6.0": "sha256-p0Xkz9kLPO46pd0W2fEQazRYku5AR3eCqaAQ4wN1gE0="
-                }
-            ]
-        },
-        "date": null,
-        "extract": null,
-        "name": "ewt-rs",
-        "passthru": null,
-        "pinned": false,
-        "src": {
-            "deepClone": false,
-            "fetchSubmodules": false,
-            "leaveDotGit": false,
-            "name": null,
-            "owner": "Master-Hash",
-            "repo": "ewt-rs",
-            "rev": "v0.5.0",
-            "sha256": "sha256-i8886lu0KZpjfD35X0A7zitUSld+mCbz5uI7+nFvnZ4=",
-            "sparseCheckout": [],
-            "type": "github"
-        },
-        "version": "v0.5.0"
     },
     "fav": {
         "cargoLock": {
