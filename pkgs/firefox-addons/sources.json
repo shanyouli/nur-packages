@@ -1,8 +1,8 @@
 {
   "noscript": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5293695/noscript-13.6.39.xpi",
-    "version": "13.6.39",
-    "sha256": "0gh75ygaw08wgqy0x8z4gxcf3nkiyg3wmls017kapsi740v1mjhm",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5367052/noscript-13.6.40.xpi",
+    "version": "13.6.40",
+    "sha256": "0davysah3lbdvd69da6k1b6ax3v57bz4v09l3fbzyvgh66qcriry",
     "pname": "noscript"
   },
   "browserpass-ce": {
@@ -18,9 +18,9 @@
     "pname": "download-with-aria2"
   },
   "surfingkeys_ff": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/4573120/surfingkeys_ff-1.17.11.xpi",
-    "version": "1.17.11",
-    "sha256": "1y58gpz1wzz90h5x15l73qr6l39zz9dqs1ys2yva3jqzvyjyai7h",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5368701/surfingkeys_ff-1.19.4.xpi",
+    "version": "1.19.4",
+    "sha256": "1msx1ch1azz764xillm15j6vnzjsfbjiflgi38wbiw3s3d4k7bim",
     "pname": "surfingkeys_ff"
   },
   "auto-tab-discard": {
@@ -66,9 +66,9 @@
     "pname": "immersive-translate"
   },
   "darkreader": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5348824/darkreader-4.9.136.xpi",
-    "version": "4.9.136",
-    "sha256": "0305q7qglz851vkc8nysjw4lpf74p6qs0f85890bqz9fc482j1jn",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5370005/darkreader-4.9.137.xpi",
+    "version": "4.9.137",
+    "sha256": "0ggyjz1h2blab5d6g5x58lkjlbb5cddzfsysskqwks7xdx8dl1ip",
     "pname": "darkreader"
   },
   "chrome-mask": {
@@ -90,9 +90,9 @@
     "pname": "easy-image-blocker"
   },
   "kiss-translator": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5290056/kiss_translator-2.2.7.xpi",
-    "version": "2.2.7",
-    "sha256": "0fhha6hfjdjnj5g05np1zkxs21gkxp4mnsfdaj6a6klk1jh41hjw",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5363974/kiss_translator-2.2.8.xpi",
+    "version": "2.2.8",
+    "sha256": "1jm0h2gj0yd5q709hs39l55szmnimczg3xj06yc9x6zzpgi9bzv2",
     "pname": "kiss-translator"
   },
   "raindropio": {
