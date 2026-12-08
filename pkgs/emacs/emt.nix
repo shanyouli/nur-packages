@@ -4,6 +4,8 @@
   lib,
   rustPlatform,
   stdenv,
+  pkg-config,
+  zstd,
 }:
 let
   version = lib.removePrefix "v" source.version;
@@ -15,7 +17,11 @@ let
     cargoRoot = "module";
     buildAndTestSubdir = "module";
     cargoLock = source.cargoLock."module/Cargo.lock";
-    nativeBuildInputs = [ rustPlatform.bindgenHook ];
+    nativeBuildInputs = [
+      rustPlatform.bindgenHook
+      pkg-config
+    ];
+    buildInputs = [ zstd ];
   };
 in
 melpaBuild {
