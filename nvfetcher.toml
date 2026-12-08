@@ -61,10 +61,6 @@ cargo_lock = [ "./src-tauri/Cargo.lock" ]
 src.github = "OwO-Network/DeepLX"
 fetch.github = "OwO-Network/DeepLX"
 
-[ewt-rs]
-src.github = "Master-Hash/ewt-rs"
-fetch.github = "Master-Hash/ewt-rs"
-cargo_lock = [ "Cargo.lock" ]
 
 [fav]
 src.github_tag = "kingwingfly/fav"
@@ -376,9 +372,9 @@ git.date_format = "%Y%m%d"
 fetch.git = "https://codeberg.org/MonadicSheep/emureader"
 
 [emt]
-src.git = "https://github.com/roife/emt"
-git.date_format = "%Y%m%d"
-fetch.github = "roife/emt"
+src.github = "LuciusChen/emt"
+fetch.github = "LuciusChen/emt"
+cargo_lock = ["module/Cargo.lock"]
 
 [elog]
 src.git = "https://github.com/Kinneyzhang/elog"
