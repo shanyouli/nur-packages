@@ -8,6 +8,7 @@
   apple-sdk,
   aws-lc,
   zstd,
+  oniguruma,
 }:
 rustPlatform.buildRustPackage rec {
   inherit (source) pname version src;
@@ -20,6 +21,7 @@ rustPlatform.buildRustPackage rec {
     openssl
     aws-lc
     zstd
+    oniguruma
   ]
   ++ lib.optionals stdenv.isDarwin [ apple-sdk ];
   cargoLock = source.cargoLock."Cargo.lock";
