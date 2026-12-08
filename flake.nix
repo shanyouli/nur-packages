@@ -47,8 +47,6 @@
       url = "github:Mic92/nix-index-database";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    # cl-nix-lite, 用于 mac-app-util 包
-    cl-nix-lite.url = "github:hraban/cl-nix-lite";
   };
   outputs =
     { nixpkgs, flake-parts, ... }@inputs:

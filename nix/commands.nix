@@ -77,7 +77,7 @@
             nvfetcher_bin = inputs'.nvfetcher.packages.default;
           in
           ''
-            use std log
+            use std/log
             log info $"The execution file path is ($env.FILE_PWD)"
             let base_key_args = [ "-r" "10"  "--keep-going" "-j" "3" "--commit-changes"]
             let nvfetcher_config = $env.HOME | path join ".config" "nvfetcher.toml"

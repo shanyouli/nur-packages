@@ -201,9 +201,6 @@ let
     }
     // (mapModules ./plib/build-support callPkg)
     // lua-overlay
-    // {
-      inherit (prev.extend inputs.cl-nix-lite.overlays.default) lispPackagesLite;
-    }
     // emacs-overlay
     // (mapPkgs "common" callPkg)
     // {

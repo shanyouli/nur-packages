@@ -241,10 +241,6 @@ fetch.url = "https://github.com/nashamri/spacemacs-logo/raw/$ver/spacemacs.icns"
 src.github = "blacktop/lporg"
 fetch.github = "blacktop/lporg"
 
-[mac-app-util]
-src.git = "https://github.com/hraban/mac-app-util"
-fetch.url = "https://github.com/hraban/mac-app-util/raw/$ver/main.lisp"
-
 [mkalias]
 src.github_tag = "reckenrode/mkAlias"
 fetch.github = "reckenrode/mkAlias"
