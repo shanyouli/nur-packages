@@ -8,6 +8,7 @@
   buildPythonApplication,
   uv-build,
   wcwidth,
+  pyprojectVersionPatchHook,
 }:
 buildPythonApplication rec {
   version =
@@ -19,6 +20,7 @@ buildPythonApplication rec {
 
   nativeBuildInputs = [
     installShellFiles
+    pyprojectVersionPatchHook
   ]
   ++ lib.optionals stdenv.hostPlatform.isDarwin [ darwin.ps ];
 

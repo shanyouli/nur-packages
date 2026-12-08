@@ -16,7 +16,6 @@ buildPythonPackage rec {
   version =
     if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
   propagatedBuildInputs = [
-
     requests
     beautifulsoup4
     fake-useragent
