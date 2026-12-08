@@ -9,6 +9,7 @@
   aws-lc,
   zstd,
   oniguruma,
+  sqlite,
 }:
 rustPlatform.buildRustPackage rec {
   inherit (source) pname version src;
@@ -22,6 +23,7 @@ rustPlatform.buildRustPackage rec {
     aws-lc
     zstd
     oniguruma
+    sqlite
   ]
   ++ lib.optionals stdenv.isDarwin [ apple-sdk ];
   cargoLock = source.cargoLock."Cargo.lock";
