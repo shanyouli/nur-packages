@@ -66,16 +66,16 @@
   };
   cc-switch = {
     pname = "cc-switch";
-    version = "v5.12.0";
+    version = "v5.12.1";
     src = fetchFromGitHub {
       owner = "SaladDay";
       repo = "cc-switch-cli";
-      rev = "v5.12.0";
+      rev = "v5.12.1";
       fetchSubmodules = false;
-      sha256 = "sha256-ozJX+Nm8hFka+PuJ50odmUGylA4sDIbnlNrayNUHUBc=";
+      sha256 = "sha256-jLryC2oxM0O3gQqVVReFgPVlE2hfxXzdbWrxNO5DO2Q=";
     };
     cargoLock."./src-tauri/Cargo.lock" = {
-      lockFile = ./. + "/sha256-ozJX+Nm8hFka+PuJ50odmUGylA4sDIbnlNrayNUHUBc=/./src-tauri/Cargo.lock";
+      lockFile = ./. + "/sha256-jLryC2oxM0O3gQqVVReFgPVlE2hfxXzdbWrxNO5DO2Q=/./src-tauri/Cargo.lock";
       outputHashes = {
         
       };
@@ -153,17 +153,17 @@
   };
   emacs-reader = {
     pname = "emacs-reader";
-    version = "0bb4a4058c0b7bb47a3887875cd856e2aab2ba57";
+    version = "6340eb96122deb4b5d42d79f2cc77bce6779e090";
     src = fetchgit {
       url = "https://codeberg.org/MonadicSheep/emureader";
-      rev = "0bb4a4058c0b7bb47a3887875cd856e2aab2ba57";
+      rev = "6340eb96122deb4b5d42d79f2cc77bce6779e090";
       fetchSubmodules = false;
       deepClone = false;
       leaveDotGit = false;
       sparseCheckout = [ ];
-      sha256 = "sha256-rJbf1tgFikZSaurcHdsb5+KmKm8JNCxJrAkqkArAAQY=";
+      sha256 = "sha256-giF32Uq95sMrNpiwUn6k/p29aOLOEpgTflDQqROoZW4=";
     };
-    date = "20261207";
+    date = "20261208";
   };
   "emacs30.ns-mac-input-source" = {
     pname = "emacs30.ns-mac-input-source";
@@ -283,15 +283,20 @@
   };
   emt = {
     pname = "emt";
-    version = "a7f68cef086ce9b2f3477d572add60ba28e54b1d";
+    version = "v0.12.0";
     src = fetchFromGitHub {
-      owner = "roife";
+      owner = "LuciusChen";
       repo = "emt";
-      rev = "a7f68cef086ce9b2f3477d572add60ba28e54b1d";
+      rev = "v0.12.0";
       fetchSubmodules = false;
-      sha256 = "sha256-nAVLHoPKP9nIO3ZgSPQ87lh6UTzph4+JPqEbogXrRVQ=";
+      sha256 = "sha256-Ysre7OsQTH54EFEDKhSXP7XDtxjTrgm+HlI4YGKEIm0=";
     };
-    date = "20260616";
+    cargoLock."module/Cargo.lock" = {
+      lockFile = ./. + "/sha256-Ysre7OsQTH54EFEDKhSXP7XDtxjTrgm+HlI4YGKEIm0=/module/Cargo.lock";
+      outputHashes = {
+        
+      };
+    };
   };
   etaf = {
     pname = "etaf";
@@ -304,23 +309,6 @@
       sha256 = "sha256-OwM+WwSAZCy/FopgFw+i4K5dGFQk4k0xL6OkMtV8fOI=";
     };
     date = "20261206";
-  };
-  ewt-rs = {
-    pname = "ewt-rs";
-    version = "v0.5.0";
-    src = fetchFromGitHub {
-      owner = "Master-Hash";
-      repo = "ewt-rs";
-      rev = "v0.5.0";
-      fetchSubmodules = false;
-      sha256 = "sha256-i8886lu0KZpjfD35X0A7zitUSld+mCbz5uI7+nFvnZ4=";
-    };
-    cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-i8886lu0KZpjfD35X0A7zitUSld+mCbz5uI7+nFvnZ4=/Cargo.lock";
-      outputHashes = {
-        "rust_icu_common-5.6.0" = "sha256-p0Xkz9kLPO46pd0W2fEQazRYku5AR3eCqaAQ4wN1gE0=";
-      };
-    };
   };
   fav = {
     pname = "fav";
