@@ -7,6 +7,7 @@
   stdenv,
   apple-sdk,
   aws-lc,
+  zstd,
 }:
 rustPlatform.buildRustPackage rec {
   inherit (source) pname version src;
@@ -18,6 +19,7 @@ rustPlatform.buildRustPackage rec {
   buildInputs = [
     openssl
     aws-lc
+    zstd
   ]
   ++ lib.optionals stdenv.isDarwin [ apple-sdk ];
   cargoLock = source.cargoLock."Cargo.lock";

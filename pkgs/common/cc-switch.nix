@@ -4,6 +4,7 @@
   lib,
   pkg-config,
   zstd,
+  sqlite,
 }:
 rustPlatform.buildRustPackage rec {
   inherit (source) pname version src;
@@ -11,7 +12,10 @@ rustPlatform.buildRustPackage rec {
   cargoRoot = "src-tauri";
   buildAndTestSubdir = "src-tauri";
   nativeBuildInputs = [ pkg-config ];
-  buildInputs = [ zstd ];
+  buildInputs = [
+    zstd
+    sqlite
+  ];
   # The upstream repository owns the Rust test suite. The flake package is
   # intended to build and install the CLI on NixOS without depending on
   # host-specific assistant CLIs or live config fixtures during checkPhase.
