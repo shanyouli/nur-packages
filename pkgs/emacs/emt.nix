@@ -2,24 +2,12 @@
   source,
   melpaBuild,
   lib,
-  rustPlatform,
   stdenv,
-  pkg-config,
-  zstd,
+  emt-module,
 }:
 let
   version = lib.removePrefix "v" source.version;
   moduleName = "libemt_module${stdenv.hostPlatform.extensions.sharedLibrary}";
-  emtModule = rustPlatform.buildRustPackage {
-    pname = "emt-module";
-    inherit version;
-    inherit (source) src;
-    cargoRoot = "module";
-    buildAndTestSubdir = "module";
-    cargoLock = source.cargoLock."module/Cargo.lock";
-    nativeBuildInputs = [ pkg-config ];
-    buildInputs = [ zstd ];
-  };
 in
 melpaBuild {
   inherit (source) pname src;
@@ -34,7 +22,7 @@ melpaBuild {
       "(concat \"$out/share/emacs/site-lisp/elpa/emt-${version}/libemt_module\" module-file-suffix)"
   '';
   postInstall = ''
-    install -Dm444 ${emtModule}/lib/${moduleName} \
+    install -Dm444 ${emt-module}/lib/${moduleName} \
       $out/share/emacs/site-lisp/elpa/emt-${version}/${moduleName}
   '';
   meta = {
