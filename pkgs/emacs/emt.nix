@@ -21,7 +21,7 @@ let
       rustPlatform.bindgenHook
       pkg-config
     ];
-    buildInputs = [ zstd ];
+    buildInputs = [ zstd.dev ];
   };
 in
 melpaBuild {
