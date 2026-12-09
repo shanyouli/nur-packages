@@ -17,10 +17,7 @@ let
     cargoRoot = "module";
     buildAndTestSubdir = "module";
     cargoLock = source.cargoLock."module/Cargo.lock";
-    nativeBuildInputs = [
-      rustPlatform.bindgenHook
-      pkg-config
-    ];
+    nativeBuildInputs = [ pkg-config ];
     buildInputs = [ zstd ];
   };
 in
