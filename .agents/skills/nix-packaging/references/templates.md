@@ -49,7 +49,7 @@ rustPlatform.buildRustPackage rec {
   version =
     if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
   nativeBuildInputs = [ pkg-config ];
-  buildInputs = [ openssl ] ++ lib.optionals stdenv.isDarwin [ apple-sdk ];
+  buildInputs = [ openssl ] ++ lib.optionals stdenv.hostPlatform.isDarwin [ apple-sdk ];
   env = {
     OPENSSL_NO_VENDOR = true; # 禁用 openssl-sys 源码 vendoring，用系统 openssl
   };

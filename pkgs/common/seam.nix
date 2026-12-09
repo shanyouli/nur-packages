@@ -24,7 +24,7 @@ rustPlatform.buildRustPackage rec {
   ];
   doCheck = false;
   cargoLock = source.cargoLock."Cargo.lock";
-  buildInputs = [ openssl ] ++ lib.optionals stdenv.isDarwin [ apple-sdk ];
+  buildInputs = [ openssl ] ++ lib.optionals stdenv.hostPlatform.isDarwin [ apple-sdk ];
   env = {
     OPENSSL_NO_VENDOR = true;
   };
