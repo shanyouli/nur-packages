@@ -4,7 +4,7 @@
 
 [![Cachix Cache](https://img.shields.io/badge/cachix-shanyouli-blue.svg)](https://shanyouli.cachix.org)
 
-- LAST_MODIFY: 2026-12-08 15:30:48 UTC
+- LAST_MODIFY: 2026-12-10 05:36:37 UTC
 
 
 ## How to use
@@ -72,17 +72,17 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |:---|:---|:---|:---|
 |[**aubeshim**](https://github.com/mwolson/aubeshim)||1.8.0|Replace all {bun, npm, pnpm, yarn} with aube|
 |[**bash-env-json**](https://github.com/tesujimath/bash-env-json)||0.11.0| export of Bash environment as JSON|
-|[**cc-switch**](https://github.com/saladday/cc-switch-cli)||5.12.0|CLI manager for Claude Code, Codex, Gemini, OpenCode, and OpenClaw|
+|[**cc-switch**](https://github.com/saladday/cc-switch-cli)||5.12.1|CLI manager for Claude Code, Codex, Gemini, OpenCode, and OpenClaw|
 |[**clash2singbox**](https://github.com/xmdhs/clash2singbox)||0.2.0|将 clash.meta 格式的配置文件或链接转换为 sing-box 格式|
 |[**deeplx**](https://github.com/OwO-Network/DeepLX)||1.3.2|DeepL Free API (No TOKEN required|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.1|Extensible, customizable GNU text editor|
 |[**emacs**](https://www.gnu.org/software/emacs/)||20261204.0|Extensible, customizable GNU text editor|
 |[**elog**](https://github.com/Kinneyzhang/elog)||9.9.20251217|A powerful logging system for Emacs Lisp inspired by Log4j, Winston and loguru|
-|[**emureader**](https://codeberg.org/MonadicSheep/emureader)||9.9.20261207|An all-in-one document reader for all formats in Emacs, backed by MuPDF|
-|[**emt**](https://github.com/roife/emt)||9.9.20260616|Emacs macOS Tokenizer, tokenizing CJK words with macOS's built-in NLP tokenizer. |
+|[**emureader**](https://codeberg.org/MonadicSheep/emureader)||9.9.20261208|An all-in-one document reader for all formats in Emacs, backed by MuPDF|
+|[**emt**](https://github.com/LuciusChen/emt)||0.12.0|Han word boundaries for Emacs via jieba-rs|
 |[**emacs-packages-etaf**](https://github.com/emacs-taf/etaf)|||ETAF framework and bundled packages|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.2-rc1|Extensible, customizable GNU text editor|
-|[**ewt-rs**](https://github.com/Master-Hash/ewt-rs)||0.5.0|A Rust implementation of Easy Web Token|
+|[**emt-module**](https://github.com/LuciusChen/emt)||0.12.0|Rust dynamic module for the emt Emacs package|
 |[**fav**](https://github.com/kingwingfly/fav)||1.4.0|Back up your favorite bilibili resources with CLI|
 |[**fisher**](https://github.com/jorgebucaran/fisher)||4.4.8|A plugin manager for Fish|
 |[**flexfox**](https://github.com/yuuqilin/FlexFox)||7.1.3|Firefox Chrome css|
