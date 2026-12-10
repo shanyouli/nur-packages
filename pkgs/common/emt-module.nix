@@ -16,7 +16,10 @@ rustPlatform.buildRustPackage {
   cargoRoot = "module";
   buildAndTestSubdir = "module";
   cargoLock = source.cargoLock."module/Cargo.lock";
-  nativeBuildInputs = [ pkg-config ];
+  nativeBuildInputs = [
+    rustPlatform.bindgenHook
+    pkg-config
+  ];
   buildInputs = [ zstd ];
 
   meta = {

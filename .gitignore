@@ -11,3 +11,4 @@ __pycache__
 nix-build-uncached.log*
 /.treefmt.toml
 /.agent-shell/
+/docs/plans/
