@@ -18,9 +18,9 @@
     "pname": "download-with-aria2"
   },
   "surfingkeys_ff": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5368701/surfingkeys_ff-1.19.4.xpi",
-    "version": "1.19.4",
-    "sha256": "1msx1ch1azz764xillm15j6vnzjsfbjiflgi38wbiw3s3d4k7bim",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5379774/surfingkeys_ff-1.19.5.xpi",
+    "version": "1.19.5",
+    "sha256": "0wk6sxpwg7d74lxrlciw1lfsfcldvxac63ry09la8vsnsnrdjgpg",
     "pname": "surfingkeys_ff"
   },
   "auto-tab-discard": {
