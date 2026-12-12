@@ -442,66 +442,66 @@
   };
   maple-mono = {
     pname = "maple-mono";
-    version = "8-417c372";
+    version = "8-f4c5780";
     src = fetchurl {
-      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-TTF.zip";
-      sha256 = "sha256-iat5xdy0Ku8rkbOaI++QE5jfz8XUc6O0VFT5TQxaG+0=";
+      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-TTF.zip";
+      sha256 = "sha256-qDb5bNWbXmsg/4J0ZEBC/3YlJY69KFobm/DD7wnD6Yo=";
     };
   };
   maple-mono-cn = {
     pname = "maple-mono-cn";
-    version = "8-417c372";
+    version = "8-f4c5780";
     src = fetchurl {
-      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-CN.zip";
-      sha256 = "sha256-Up4hkuyPuh6ekaKWuBuGK62/2ej94PYpRZUtiXvu7R0=";
+      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-CN.zip";
+      sha256 = "sha256-7MqNeq0dfdzeryLxE8tk8eCjmD3+tfww0rojX4eQZhU=";
     };
   };
   maple-mono-cn-vf = {
     pname = "maple-mono-cn-vf";
-    version = "8-417c372";
+    version = "8-f4c5780";
     src = fetchurl {
-      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-CN-VF.zip";
-      sha256 = "sha256-Z+RuJ5NBb0butoOZ8CCpAJ+jkU5CzeU82Ep6d3jUssg=";
+      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-CN-VF.zip";
+      sha256 = "sha256-smd05igRi32ufTwReBhap0Kqop4ajKi+bqPt/uaAfuw=";
     };
   };
   maple-mono-nf = {
     pname = "maple-mono-nf";
-    version = "8-417c372";
+    version = "8-f4c5780";
     src = fetchurl {
-      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-NF.zip";
-      sha256 = "sha256-MzAvMHmRrytHwa5IgxBdDL7L1pFTcccKdz/bGEN7lEg=";
+      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF.zip";
+      sha256 = "sha256-PUAMhsp/RlkNViLv2zbttu8Uk2g6vApQVJAiHuefu8Y=";
     };
   };
   maple-mono-nf-cn = {
     pname = "maple-mono-nf-cn";
-    version = "8-417c372";
+    version = "8-f4c5780";
     src = fetchurl {
-      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-NF-CN.zip";
-      sha256 = "sha256-Nem1FxkHWGcPDOOispV7qP9ne+q3nAGY1Ozn3/H5fkA=";
+      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF-CN.zip";
+      sha256 = "sha256-+56oE/BGRNVvx9Ayr9QnQCq6xvDOZUlSJGp9RWF9c9Q=";
     };
   };
   maple-mono-nf-cn-vf = {
     pname = "maple-mono-nf-cn-vf";
-    version = "8-417c372";
+    version = "8-f4c5780";
     src = fetchurl {
-      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-NF-CN-VF.zip";
-      sha256 = "sha256-AwM98x/02U6LtU3fVB6qm2uaQFt3VZ5PK7Ic9d8RbF8=";
+      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF-CN-VF.zip";
+      sha256 = "sha256-f75WDpypiwEtmx6SWEfUYYLsUzsxQsOI1d8192eUGMI=";
     };
   };
   maple-mono-nf-vf = {
     pname = "maple-mono-nf-vf";
-    version = "8-417c372";
+    version = "8-f4c5780";
     src = fetchurl {
-      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-NF-VF.zip";
-      sha256 = "sha256-95HOo+NoP64VMxQD8+/mDv2cPT6i0Y/bq2ycYd6xTVo=";
+      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF-VF.zip";
+      sha256 = "sha256-xOgcsJFIr/PWo1cvYTCiA3vV32GzybHQD2Fz2+x9Dtg=";
     };
   };
   maple-mono-vf = {
     pname = "maple-mono-vf";
-    version = "8-417c372";
+    version = "8-f4c5780";
     src = fetchurl {
-      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-VF.zip";
-      sha256 = "sha256-iUbLMWhsOV4y4rIw1Ykrkru7V3Cg79RRCKaRmQTYG34=";
+      url = "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-VF.zip";
+      sha256 = "sha256-E3GGo5aLlCIBQPvUuyMDoTCDssw0oMv6GD4USpney0I=";
     };
   };
   mkalias = {

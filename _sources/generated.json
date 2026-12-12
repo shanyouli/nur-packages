@@ -739,11 +739,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-iat5xdy0Ku8rkbOaI++QE5jfz8XUc6O0VFT5TQxaG+0=",
+            "sha256": "sha256-qDb5bNWbXmsg/4J0ZEBC/3YlJY69KFobm/DD7wnD6Yo=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-TTF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-TTF.zip"
         },
-        "version": "8-417c372"
+        "version": "8-f4c5780"
     },
     "maple-mono-cn": {
         "cargoLock": null,
@@ -754,11 +754,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Up4hkuyPuh6ekaKWuBuGK62/2ej94PYpRZUtiXvu7R0=",
+            "sha256": "sha256-7MqNeq0dfdzeryLxE8tk8eCjmD3+tfww0rojX4eQZhU=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-CN.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-CN.zip"
         },
-        "version": "8-417c372"
+        "version": "8-f4c5780"
     },
     "maple-mono-cn-vf": {
         "cargoLock": null,
@@ -769,11 +769,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Z+RuJ5NBb0butoOZ8CCpAJ+jkU5CzeU82Ep6d3jUssg=",
+            "sha256": "sha256-smd05igRi32ufTwReBhap0Kqop4ajKi+bqPt/uaAfuw=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-CN-VF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-CN-VF.zip"
         },
-        "version": "8-417c372"
+        "version": "8-f4c5780"
     },
     "maple-mono-nf": {
         "cargoLock": null,
@@ -784,11 +784,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-MzAvMHmRrytHwa5IgxBdDL7L1pFTcccKdz/bGEN7lEg=",
+            "sha256": "sha256-PUAMhsp/RlkNViLv2zbttu8Uk2g6vApQVJAiHuefu8Y=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-NF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF.zip"
         },
-        "version": "8-417c372"
+        "version": "8-f4c5780"
     },
     "maple-mono-nf-cn": {
         "cargoLock": null,
@@ -799,11 +799,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Nem1FxkHWGcPDOOispV7qP9ne+q3nAGY1Ozn3/H5fkA=",
+            "sha256": "sha256-+56oE/BGRNVvx9Ayr9QnQCq6xvDOZUlSJGp9RWF9c9Q=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-NF-CN.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF-CN.zip"
         },
-        "version": "8-417c372"
+        "version": "8-f4c5780"
     },
     "maple-mono-nf-cn-vf": {
         "cargoLock": null,
@@ -814,11 +814,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-AwM98x/02U6LtU3fVB6qm2uaQFt3VZ5PK7Ic9d8RbF8=",
+            "sha256": "sha256-f75WDpypiwEtmx6SWEfUYYLsUzsxQsOI1d8192eUGMI=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-NF-CN-VF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF-CN-VF.zip"
         },
-        "version": "8-417c372"
+        "version": "8-f4c5780"
     },
     "maple-mono-nf-vf": {
         "cargoLock": null,
@@ -829,11 +829,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-95HOo+NoP64VMxQD8+/mDv2cPT6i0Y/bq2ycYd6xTVo=",
+            "sha256": "sha256-xOgcsJFIr/PWo1cvYTCiA3vV32GzybHQD2Fz2+x9Dtg=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-NF-VF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF-VF.zip"
         },
-        "version": "8-417c372"
+        "version": "8-f4c5780"
     },
     "maple-mono-vf": {
         "cargoLock": null,
@@ -844,11 +844,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-iUbLMWhsOV4y4rIw1Ykrkru7V3Cg79RRCKaRmQTYG34=",
+            "sha256": "sha256-E3GGo5aLlCIBQPvUuyMDoTCDssw0oMv6GD4USpney0I=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-417c372/MapleMono-VF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-VF.zip"
         },
-        "version": "8-417c372"
+        "version": "8-f4c5780"
     },
     "mkalias": {
         "cargoLock": {
