@@ -212,6 +212,11 @@ src.github = "z-shell/zpmod"
 fetch.github = "z-shell/zpmod"
 git.fetchSubmodules = true
 
+[weavon]
+src.github_tag = "weavon/weavon"
+fetch.github = "weavon/weavon"
+cargo_lock = ["Cargo.lock"]
+
 ### darwin
 
 [borders]
