@@ -15,10 +15,9 @@ melpaBuild {
     websocket
   ]
   ++ lib.optional withConsult consult;
-  files = "(:defaults )";
-  postPatch = ''
-    cp lisp/*.el .
-    ${lib.optionalString withConsult "cp extensions/consult-rexel/*.el ."}
+  files = ''
+    "lisp/*.el"
+    ${lib.optionalString withConsult ''"extensions/consult-rexel/*.el"''}
   '';
   meta = {
     homepage = "https://github.com/dakra/rexel";
