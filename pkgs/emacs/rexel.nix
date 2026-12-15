@@ -16,8 +16,10 @@ melpaBuild {
   ]
   ++ lib.optional withConsult consult;
   files = ''
-    "lisp/*.el"
-    ${lib.optionalString withConsult ''"extensions/consult-rexel/*.el"''}
+    (
+      "lisp/*.el"
+      ${lib.optionalString withConsult ''"extensions/consult-rexel/*.el"''}
+    )
   '';
   meta = {
     homepage = "https://github.com/dakra/rexel";
