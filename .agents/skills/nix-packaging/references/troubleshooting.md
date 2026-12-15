@@ -141,10 +141,9 @@ error: dlopen(/var/folders/.../.xxxxxxxx.node, 0x0001): Library not loaded: @rpa
 
 ## 14. 版本号异常
 
-- `source.version` 是 40 位 hash：说明 nvfetcher 走了分支跟踪但没配 `date_format`，
-  检查 `src.git` + `git.date_format`；`nurSources` 会兜底转成 `9.9.<date>`。
-- 版本带 `v` 前缀：包内用 `lib.removePrefix "v" source.version` 或 nvfetcher
-  `src.from_pattern`/`to_pattern` 处理。
+- `source.rawVersion` 是 40 位 hash：说明 nvfetcher 走了分支跟踪；检查 `src.git` 是否配置了
+  `git.date_format`。`nurSources` 会在存在 `date` 时将可用的 `source.version` 归一化为 `9.9.<date>`，原始 hash 保存在 `rawVersion`。
+- 版本号处理通常不需要在包内重复完成：`nurSources` 已移除 `version` 的 `v` 前缀。只有包需要特殊版本格式时，才使用 nvfetcher 的 `src.from_pattern`/`src.to_pattern` 或包内显式转换。
 
 ## 15. 找不到同类问题的写法
 

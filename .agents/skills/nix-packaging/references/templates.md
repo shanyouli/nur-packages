@@ -14,9 +14,7 @@
   source,
 }:
 rustPlatform.buildRustPackage rec {
-  inherit (source) pname src;
-  version =
-    if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+  inherit (source) pname src version;
   cargoLock = source.cargoLock."Cargo.lock";
 
   meta = with lib; {
@@ -45,9 +43,7 @@ rustPlatform.buildRustPackage rec {
   source,
 }:
 rustPlatform.buildRustPackage rec {
-  inherit (source) pname src;
-  version =
-    if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+  inherit (source) pname src version;
   nativeBuildInputs = [ pkg-config ];
   buildInputs = [ openssl ] ++ lib.optionals stdenv.hostPlatform.isDarwin [ apple-sdk ];
   env = {
@@ -109,9 +105,7 @@ rustPlatform.buildRustPackage rec {
   source,
 }:
 unstable.rustPlatform.buildRustPackage rec {
-  inherit (source) pname src;
-  version =
-    if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+  inherit (source) pname src version;
   cargoLock = source.cargoLock."Cargo.lock";
   postConfigure = ''
     cargo metadata --offline
@@ -135,9 +129,7 @@ unstable.rustPlatform.buildRustPackage rec {
   source,
 }:
 buildGoModule rec {
-  inherit (source) pname src;
-  version =
-    if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+  inherit (source) pname src version;
   vendorHash = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="; # 先占位，构建后替换
   subPackages = [ "." ]; # 或 [ "cmd/sing-box" ]
   ldflags = [
@@ -177,9 +169,7 @@ buildGoModule rec {
   source,
 }:
 buildGoModule rec {
-  inherit (source) pname src;
-  version =
-    if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+  inherit (source) pname src version;
   vendorHash = "sha256-...";
   subPackages = [ "cmd/sing-box" ];
   nativeBuildInputs = [ installShellFiles ];
@@ -217,9 +207,7 @@ buildGoModule rec {
   uv-build,
 }:
 buildPythonApplication rec {
-  inherit (source) pname src;
-  version =
-    if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+  inherit (source) pname src version;
   pyproject = true;
   build-system = [ uv-build ]; # 按 pyproject.toml [build-system] requires 填
   nativeBuildInputs = [ installShellFiles ]
@@ -255,9 +243,7 @@ let
     /* 按 import 逐个列出 */;
 in
 buildPythonPackage rec {
-  inherit (source) pname src;
-  version =
-    if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+  inherit (source) pname src version;
   propagatedBuildInputs = [ click requests ];
   doCheck = false;
   format = "setuptools"; # pyproject.toml 用 pyproject = true + build-system
@@ -348,9 +334,7 @@ stdenvNoCC.mkDerivation rec {
 }:
 runCommand "firefox-userchromejs"
   {
-    inherit (source) pname src;
-    version =
-      if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+    inherit (source) pname src version;
     meta = with lib; {
       homepage = "https://github.com/benzBrake/userChrome.js-Loader";
       description = "Firefox scripts";
@@ -403,9 +387,7 @@ runCommand source.pname
   source,
 }:
 stdenv.mkDerivation rec {
-  inherit (source) pname src;
-  version =
-    if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+  inherit (source) pname src version;
   buildInputs = [ apple-sdk ];
   installPhase = ''
     mkdir -p $out/bin
@@ -504,9 +486,7 @@ melpaBuild {
   source,
 }:
 buildFishPlugin rec {
-  inherit (source) pname src;
-  version =
-    if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+  inherit (source) pname src version;
   dontCheck = true;
   meta = {
     description = "A plugin manager for Fish";

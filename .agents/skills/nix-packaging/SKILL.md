@@ -31,9 +31,7 @@ nix/pkgs.nix 的 callPkg' 按包文件名取同名源，注入参数：
   只声明实际用到的形参，装配层按 `functionArgs` 自动求交集注入。
 - 包目录下若有 `sources.json`（配合 `update.py`），则优先于 nvfetcher 源
   （见 `pkgs/common/rime-wanxiang/`、`pkgs/darwin/firefox/`）。仅特殊场景使用。
-- `source` 经 `nix/lib/utils.nix` 的 `nurSources` 处理：`v` 前缀已去除逻辑由
-  包内自行处理；40 位 commit hash 版本会转为 `9.9.<date>`。
-
+- `source` 经 `nix/lib/utils.nix` 的 `nurSources` 统一处理：移除版本号前缀中的 `v`；当源同时包含 40 位 commit hash 和 `date` 时，将可用版本归一化为 `9.9.<date>`，并保留原始 commit 版本到 `rawVersion`。包表达式通常直接使用 `inherit (source) pname version src;`，不再重复判断 `date`/`version`。
 ### 分类目录与 flake 输出名
 
 | 目录 | 典型构建器 / 注入 | flake 输出名 |
@@ -53,9 +51,12 @@ nix/pkgs.nix 的 callPkg' 按包文件名取同名源，注入参数：
 1. **上游地址**：GitHub/GitLab repo、release 资产 URL 或 pypi 名。
 2. **包类型**：若用户没说，读上游仓库判断（看 Cargo.lock / go.mod / pyproject.toml /
    setup.py / .xpi / .dmg / .ttf 等）。判断不了再问。
-3. **跟踪策略**：跟最新 tag（`src.github`）还是跟分支（`src.git` + 日期版本）。
-   上游不发 tag → 用分支跟踪。
-
+3. **跟踪策略**：根据上游发布形态和用户需要选择：
+   - GitHub 存在正式 release：使用 `src.github`；
+   - GitHub 没有正式 release，但存在可用 tag：使用 `src.github_tag`；
+   - 需要持续跟踪分支最新提交，或上游没有 release/tag：使用 `src.git`，通常配合 `git.date_format`；
+   - 上游虽然有 release/tag，但用户明确需要分支最新版本时，仍使用 `src.git`。
+   `src.*` 决定版本来源和跟踪策略，`fetch.*` 决定源码获取方式，二者需分别确认。
 ## 3. 标准流程：新增一个包
 
 1. **定位**：确定包类型与分类目录（见 §4 决策树）。
@@ -112,14 +113,14 @@ nix/pkgs.nix 的 callPkg' 按包文件名取同名源，注入参数：
 
 ## 5. 核心惯例（所有模板共用）
 
-**版本号**（nvfetcher 分支跟踪产生 `date`，tag 跟踪产生 `version`）：
+**版本号**：`nix/lib/utils.nix` 中的 `nurSources` 已统一归一化 nvfetcher 生成的 `source.version`。包表达式通常直接继承：
 
 ```nix
-version =
-  if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
+inherit (source) pname src version;
 ```
 
-tag 跟踪且确定无 `date` 时可直接 `inherit (source) pname version src;`。
+其中分支源的日期版本、tag 的 `v` 前缀移除，以及 commit 源的特殊版本归一化都由 `nurSources` 处理。
+
 
 **meta 必填项**：`description`、`homepage`、`license`（查 `lib.licenses`）、
 `mainProgram`（有可执行文件时）。平台限定：darwin 包写 `platforms = platforms.darwin;`。

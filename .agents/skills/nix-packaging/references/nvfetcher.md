@@ -16,19 +16,25 @@ TOML 中**不要写中文注释**（上游 nvfetcher 解析会报错，见文件
 
 | 配置 | 含义 | 例子 |
 |------|------|------|
-| `src.github = "owner/repo"` | 跟踪 GitHub 最新 release tag | `[tmux-fastcopy]` |
-| `src.github_tag = "owner/repo"` | 跟踪最新 git tag（含非 release） | `[mkalias]`、`[pngpaste]` |
-| `src.git = "https://...git"` + `git.date_format = "%Y%m%d"` | 跟踪分支 HEAD，版本=日期 | `[manix]`、`[rime-ice]` |
+| `src.github = "owner/repo"` | GitHub 存在正式 release 时使用，跟踪最新 release | `[tmux-fastcopy]` |
+| `src.github_tag = "owner/repo"` | GitHub 没有正式 release，但存在可用 git tag 时使用，跟踪最新 tag | `[mkalias]`、`[pngpaste]` |
+| `src.git = "https://...git"` + `git.date_format = "%Y%m%d"` | 跟踪分支最新提交；也适用于上游没有 release/tag 的仓库，版本通常使用日期 | `[manix]`、`[rime-ice]` |
 | `src.pypi = "name"` | 跟踪 pypi 版本 | `[alive-progress]` |
 | `src.webpage = "url"` + `src.regex = "..."` | 从网页正则抓版本 | `[vivaldi]`（注释示例） |
 | `src.manual = "v30"` | 固定版本 | `["emacs30.ns-mac-input-source"]` |
-| `src.from_pattern` / `src.to_pattern` | 版本号变换（配合 $ver） | `[maple-mono]` |
+| `src.from_pattern` / `src.to_pattern` | 版本号变换（配合 `$ver`） | `[maple-mono]` |
 
+选择要点：
+
+- `src.github`、`src.github_tag` 和 `src.git` 的区别在于**版本发现与跟踪策略**，不是 GitHub 与 Git 的简单替换。
+- 上游存在正式 release 时优先使用 `src.github`；只有 tag 而没有正式 release 时使用 `src.github_tag`。
+- 需要跟踪分支 HEAD 的最新提交时使用 `src.git`，即使仓库同时存在 release 或 tag 也可以这样配置。
+- `src.*` 只负责确定版本和提交；`fetch.*` 负责确定源码如何下载。常见组合是 `src.github`/`src.github_tag` 配合 `fetch.github`，而 `src.git` 通常配合 `fetch.git`；具体组合应以源的实际发布结构为准。
 ## fetch 模式（源抓取）
 
 | 配置 | 含义 | 例子 |
 |------|------|------|
-| `fetch.github = "owner/repo"` | 抓 GitHub release tag tarball | 绝大多数包 |
+| `fetch.github = "owner/repo"` | 获取 GitHub release/tag 对应的源码 tarball | 绝大多数 GitHub 源 |
 | `fetch.url = ".../$ver/..."` | 抓 release 资产（$ver 替换） | 字体 zip、.xpi、patch |
 | `fetch.pypi = "name"` | 抓 pypi sdist | `[alive-progress]` |
 | `fetch.git = "url"` | 抓 git HEAD | `[antifennel]` |
@@ -111,7 +117,9 @@ nix run .#nvfetcher   # 读 nvfetcher.toml，写 _sources/generated.nix + 锁文
 devpkgs.yml 会用 `GITHUB_TOKEN` 作为 key 执行 nvfetcher 并回推变更。
 
 - 产出经 `nix/lib/utils.nix` 的 `nurSources` 包装后注入包的 `source` 形参。
-- `source` 常见字段：`pname`、`version`、`date`（分支跟踪时）、`src`、`cargoLock`。
+- `nurSources` 会移除 `version` 的 `v` 前缀；对于同时包含 40 位 commit hash 和 `date` 的源，会将 `version` 归一化为 `9.9.<date>`，并保留原始 commit 到 `rawVersion`。
+- 包表达式通常直接使用 `inherit (source) pname src version;`，无需再次根据 `date` 判断版本。
+- `source` 常见字段：`pname`、归一化后的 `version`、`date`（分支跟踪时）、`src`、`cargoLock`。
 - 若 `~/.config/nvfetcher.toml` 或 `./secrets.toml` 存在会自动作为 key 文件
   （见 `nix/commands.nix` 的 nvfetcher 命令）。
 
