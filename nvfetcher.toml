@@ -390,3 +390,7 @@ fetch.github = "Kinneyzhang/elog"
 src.git = "https://github.com/emacs-taf/etaf"
 git.date_format = "%Y%m%d"
 fetch.github = "emacs-taf/etaf"
+
+[rexel]
+src.github = "dakra/rexel"
+fetch.github = "dakra/rexel"
