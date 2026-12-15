@@ -392,5 +392,5 @@ git.date_format = "%Y%m%d"
 fetch.github = "emacs-taf/etaf"
 
 [rexel]
-src.github = "dakra/rexel"
+src.github_tag = "dakra/rexel"
 fetch.github = "dakra/rexel"
