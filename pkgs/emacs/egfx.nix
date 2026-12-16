@@ -12,8 +12,7 @@ melpaBuild rec {
   ename = "egfx";
   nativeBuildInputs = [ gnumake ];
   files = ''
-    (:defaults
-      ("lisp" "lisp/*.el"))
+    (:defaults)
   '';
   postBuild = ''
     make -C native PROFILE=portable CC="$CC" EMACS_INCLUDE="${emacs}/include"

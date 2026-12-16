@@ -397,5 +397,6 @@ fetch.github = "dakra/rexel"
 
 
 [egfx]
-src.github = "emacs-gfx/egfx"
+src.git = "https://github.com/emacs-gfx/egfx"
+git.date_format = "%Y%m%d"
 fetch.github = "emacs-gfx/egfx"
