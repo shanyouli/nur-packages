@@ -226,6 +226,27 @@
         },
         "version": "v2.24.1"
     },
+    "egaf": {
+        "cargoLock": null,
+        "date": "20261216",
+        "extract": null,
+        "name": "egaf",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "emacs-gfx",
+            "repo": "egaf",
+            "rev": "860bb57a4393b4d1d75a7a673766f6de82fa0f4d",
+            "sha256": "sha256-MBl3ArEFsOZipWBQ8uq1KiWVvd9tTQ27/85tHh9QaFA=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "860bb57a4393b4d1d75a7a673766f6de82fa0f4d"
+    },
     "egfx": {
         "cargoLock": null,
         "date": "20261216",
@@ -240,12 +261,33 @@
             "name": null,
             "owner": "emacs-gfx",
             "repo": "egfx",
-            "rev": "3a2505bd374229304e8f103dc5c76fbab285429f",
-            "sha256": "sha256-KOp+vdZ7yaDTi1/xAgipHmXX6d6gLX8CmZcCZx3oV6s=",
+            "rev": "58707e06ce560d2f502054f3ad95546a7c0d6938",
+            "sha256": "sha256-beBzjOa9ip8WBkpLX8QXbzMa+mXPKt/HQ2yI/ymGcKE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "3a2505bd374229304e8f103dc5c76fbab285429f"
+        "version": "58707e06ce560d2f502054f3ad95546a7c0d6938"
+    },
+    "egfx-browser": {
+        "cargoLock": null,
+        "date": "20261216",
+        "extract": null,
+        "name": "egfx-browser",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "emacs-gfx",
+            "repo": "egfx-browser",
+            "rev": "775666022b196ba53a3e1ff74578855ca19b0054",
+            "sha256": "sha256-Th1hoeriay8nyiKCQ4JlyQWP7P+kk6G01nVPXmOTZ2U=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "775666022b196ba53a3e1ff74578855ca19b0054"
     },
     "elog": {
         "cargoLock": null,
@@ -305,7 +347,7 @@
     },
     "emacs30.role-patch": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "extract": null,
         "name": "emacs30.role-patch",
         "passthru": null,
@@ -314,13 +356,13 @@
             "name": null,
             "sha256": "sha256-H4Qj6n5uZsmsbdjjexGZctqhJk3gAXKiSnmnEO/LgTA=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/a08a6258981bd1b550a304d6beb65979afe97dac/patches/emacs-28/fix-window-role.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-28/fix-window-role.patch"
         },
-        "version": "a08a6258981bd1b550a304d6beb65979afe97dac"
+        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
     },
     "emacs30.round-undecorated-frame": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "extract": null,
         "name": "emacs30.round-undecorated-frame",
         "passthru": null,
@@ -329,13 +371,13 @@
             "name": null,
             "sha256": "sha256-fjnmlM6dylDbcsCb5ELBJ40ZANacJALyiXQq6ujqTD4=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/a08a6258981bd1b550a304d6beb65979afe97dac/patches/emacs-30/round-undecorated-frame.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-30/round-undecorated-frame.patch"
         },
-        "version": "a08a6258981bd1b550a304d6beb65979afe97dac"
+        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
     },
     "emacs30.system-appearance": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "extract": null,
         "name": "emacs30.system-appearance",
         "passthru": null,
@@ -344,13 +386,13 @@
             "name": null,
             "sha256": "sha256-nrPOgGQAJb/5brrrWJNDARY2jWNJ9OsMtO+LPVhHfbY=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/a08a6258981bd1b550a304d6beb65979afe97dac/patches/emacs-30/system-appearance.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-30/system-appearance.patch"
         },
-        "version": "a08a6258981bd1b550a304d6beb65979afe97dac"
+        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
     },
     "emacs31.fix-ns-x-colors": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "extract": null,
         "name": "emacs31.fix-ns-x-colors",
         "passthru": null,
@@ -359,9 +401,9 @@
             "name": null,
             "sha256": "sha256-nl0+JqjTiNOgALaX1YJ2lkXKk61Ze0ETdE3rpLiai54=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/a08a6258981bd1b550a304d6beb65979afe97dac/patches/emacs-31/fix-ns-x-colors.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/fix-ns-x-colors.patch"
         },
-        "version": "a08a6258981bd1b550a304d6beb65979afe97dac"
+        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
     },
     "emacs31.ns-mac-input-source": {
         "cargoLock": null,
@@ -380,7 +422,7 @@
     },
     "emacs31.round-undecorated-frame": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "extract": null,
         "name": "emacs31.round-undecorated-frame",
         "passthru": null,
@@ -389,13 +431,13 @@
             "name": null,
             "sha256": "sha256-yUMKHq2B4xOz0od/9vgET7KUQe7MfMQgAFFdfI7GOA8=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/a08a6258981bd1b550a304d6beb65979afe97dac/patches/emacs-31/round-undecorated-frame.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/round-undecorated-frame.patch"
         },
-        "version": "a08a6258981bd1b550a304d6beb65979afe97dac"
+        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
     },
     "emacs31.system-appearance": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "extract": null,
         "name": "emacs31.system-appearance",
         "passthru": null,
@@ -404,13 +446,13 @@
             "name": null,
             "sha256": "sha256-Uyg1A9te0oh+nXM7qq+A8sgQ5mjngumIvaWFWgsevrQ=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/a08a6258981bd1b550a304d6beb65979afe97dac/patches/emacs-31/system-appearance.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/system-appearance.patch"
         },
-        "version": "a08a6258981bd1b550a304d6beb65979afe97dac"
+        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
     },
     "emacs32.fix-ns-x-colors": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "extract": null,
         "name": "emacs32.fix-ns-x-colors",
         "passthru": null,
@@ -419,9 +461,9 @@
             "name": null,
             "sha256": "sha256-nl0+JqjTiNOgALaX1YJ2lkXKk61Ze0ETdE3rpLiai54=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/a08a6258981bd1b550a304d6beb65979afe97dac/patches/emacs-31/fix-ns-x-colors.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/fix-ns-x-colors.patch"
         },
-        "version": "a08a6258981bd1b550a304d6beb65979afe97dac"
+        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
     },
     "emacs32.ns-mac-input-source": {
         "cargoLock": null,
@@ -440,7 +482,7 @@
     },
     "emacs32.round-undecorated-frame": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "extract": null,
         "name": "emacs32.round-undecorated-frame",
         "passthru": null,
@@ -449,13 +491,13 @@
             "name": null,
             "sha256": "sha256-yUMKHq2B4xOz0od/9vgET7KUQe7MfMQgAFFdfI7GOA8=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/a08a6258981bd1b550a304d6beb65979afe97dac/patches/emacs-31/round-undecorated-frame.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/round-undecorated-frame.patch"
         },
-        "version": "a08a6258981bd1b550a304d6beb65979afe97dac"
+        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
     },
     "emacs32.system-appearance": {
         "cargoLock": null,
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "extract": null,
         "name": "emacs32.system-appearance",
         "passthru": null,
@@ -464,9 +506,9 @@
             "name": null,
             "sha256": "sha256-Uyg1A9te0oh+nXM7qq+A8sgQ5mjngumIvaWFWgsevrQ=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/a08a6258981bd1b550a304d6beb65979afe97dac/patches/emacs-31/system-appearance.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/system-appearance.patch"
         },
-        "version": "a08a6258981bd1b550a304d6beb65979afe97dac"
+        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
     },
     "emacsclient": {
         "cargoLock": null,
