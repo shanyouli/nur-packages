@@ -411,3 +411,8 @@ fetch.github = "emacs-gfx/egaf"
 src.git = "https://github.com/emacs-gfx/egfx-browser"
 git.date_format = "%Y%m%d"
 fetch.github = "emacs-gfx/egfx-browser"
+
+
+[herdrel]
+src.github = "ChyuWei/herdrel"
+fetch.github = "ChyuWei/herdrel"
