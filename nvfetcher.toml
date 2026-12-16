@@ -400,3 +400,14 @@ fetch.github = "dakra/rexel"
 src.git = "https://github.com/emacs-gfx/egfx"
 git.date_format = "%Y%m%d"
 fetch.github = "emacs-gfx/egfx"
+
+
+[egaf]
+src.git = "https://github.com/emacs-gfx/egaf"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-gfx/egaf"
+
+[egfx-browser]
+src.git = "https://github.com/emacs-gfx/egfx-browser"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-gfx/egfx-browser"
