@@ -139,6 +139,18 @@
       };
     };
   };
+  egfx = {
+    pname = "egfx";
+    version = "3a2505bd374229304e8f103dc5c76fbab285429f";
+    src = fetchFromGitHub {
+      owner = "emacs-gfx";
+      repo = "egfx";
+      rev = "3a2505bd374229304e8f103dc5c76fbab285429f";
+      fetchSubmodules = false;
+      sha256 = "sha256-KOp+vdZ7yaDTi1/xAgipHmXX6d6gLX8CmZcCZx3oV6s=";
+    };
+    date = "20261216";
+  };
   elog = {
     pname = "elog";
     version = "357781d50a05e90a31dc93d38bb3ba0949500602";
@@ -373,16 +385,16 @@
   };
   jcode = {
     pname = "jcode";
-    version = "v1.8.0";
+    version = "v1.9.0";
     src = fetchFromGitHub {
       owner = "1jehuang";
       repo = "jcode";
-      rev = "v1.8.0";
+      rev = "v1.9.0";
       fetchSubmodules = false;
-      sha256 = "sha256-NWu0pCSa9p5C6H+BMeO7Na3J2bI/GBGrtI+C35c5ZlY=";
+      sha256 = "sha256-aLokMFEVNJzIU3KUlK1aKYnvq11Rz7YSqZN8H1NP5Ik=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-NWu0pCSa9p5C6H+BMeO7Na3J2bI_GBGrtI+C35c5ZlY=/Cargo.lock";
+      lockFile = ./. + "/sha256-aLokMFEVNJzIU3KUlK1aKYnvq11Rz7YSqZN8H1NP5Ik=/Cargo.lock";
       outputHashes = {
         "agentgrep-0.2.0" = "sha256-e8g+tFbrCygxqZHhsZzo7dTdVI/rCGR0qIZp4IzouGs=";
         "mermaid-rs-renderer-0.3.1" = "sha256-uekh1vJ19dAPP7+4PiqSlJizApZLpDhBWBoyN+fgS9s=";
@@ -651,15 +663,15 @@
   };
   pyfreeproxy = {
     pname = "pyfreeproxy";
-    version = "d2822055ee146adff24bcf7777b5d60b209d985d";
+    version = "41cee1bae2ddbea59eef887a3097b0d91f1c450d";
     src = fetchFromGitHub {
       owner = "CharlesPikachu";
       repo = "freeproxy";
-      rev = "d2822055ee146adff24bcf7777b5d60b209d985d";
+      rev = "41cee1bae2ddbea59eef887a3097b0d91f1c450d";
       fetchSubmodules = false;
-      sha256 = "sha256-PQ9NjhC96XAfFkLKH5coiwe0bcDY8IBu9GRBuMO3frk=";
+      sha256 = "sha256-U+9gWWxnnqP6gInwYnT2liqN8li2aEcdTQ/vyapZ6oQ=";
     };
-    date = "20261214";
+    date = "20261215";
   };
   rexel = {
     pname = "rexel";
@@ -816,13 +828,13 @@
   };
   yabai = {
     pname = "yabai";
-    version = "v7.11.0";
+    version = "v7.11.1";
     src = fetchFromGitHub {
       owner = "Christian-SC26";
       repo = "yabai";
-      rev = "v7.11.0";
+      rev = "v7.11.1";
       fetchSubmodules = false;
-      sha256 = "sha256-rDvBnTbHw6L4Get6SiXMhHIgYeOv/8zZs2X8D/vwQxg=";
+      sha256 = "sha256-lJXYSvRKCFLLqMBGS58sdEYyCatNJ3shP2NCCQcbN0w=";
     };
   };
   yabai-zsh-completions = {

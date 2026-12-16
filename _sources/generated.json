@@ -226,6 +226,27 @@
         },
         "version": "v2.24.1"
     },
+    "egfx": {
+        "cargoLock": null,
+        "date": "20261216",
+        "extract": null,
+        "name": "egfx",
+        "passthru": null,
+        "pinned": false,
+        "src": {
+            "deepClone": false,
+            "fetchSubmodules": false,
+            "leaveDotGit": false,
+            "name": null,
+            "owner": "emacs-gfx",
+            "repo": "egfx",
+            "rev": "3a2505bd374229304e8f103dc5c76fbab285429f",
+            "sha256": "sha256-KOp+vdZ7yaDTi1/xAgipHmXX6d6gLX8CmZcCZx3oV6s=",
+            "sparseCheckout": [],
+            "type": "github"
+        },
+        "version": "3a2505bd374229304e8f103dc5c76fbab285429f"
+    },
     "elog": {
         "cargoLock": null,
         "date": "20251217",
@@ -622,7 +643,7 @@
     "jcode": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-NWu0pCSa9p5C6H+BMeO7Na3J2bI_GBGrtI+C35c5ZlY=/Cargo.lock",
+                "sha256-aLokMFEVNJzIU3KUlK1aKYnvq11Rz7YSqZN8H1NP5Ik=/Cargo.lock",
                 {
                     "agentgrep-0.2.0": "sha256-e8g+tFbrCygxqZHhsZzo7dTdVI/rCGR0qIZp4IzouGs=",
                     "mermaid-rs-renderer-0.3.1": "sha256-uekh1vJ19dAPP7+4PiqSlJizApZLpDhBWBoyN+fgS9s="
@@ -641,12 +662,12 @@
             "name": null,
             "owner": "1jehuang",
             "repo": "jcode",
-            "rev": "v1.8.0",
-            "sha256": "sha256-NWu0pCSa9p5C6H+BMeO7Na3J2bI/GBGrtI+C35c5ZlY=",
+            "rev": "v1.9.0",
+            "sha256": "sha256-aLokMFEVNJzIU3KUlK1aKYnvq11Rz7YSqZN8H1NP5Ik=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.8.0"
+        "version": "v1.9.0"
     },
     "jeejah": {
         "cargoLock": null,
@@ -1104,7 +1125,7 @@
     },
     "pyfreeproxy": {
         "cargoLock": null,
-        "date": "20261214",
+        "date": "20261215",
         "extract": null,
         "name": "pyfreeproxy",
         "passthru": null,
@@ -1116,12 +1137,12 @@
             "name": null,
             "owner": "CharlesPikachu",
             "repo": "freeproxy",
-            "rev": "d2822055ee146adff24bcf7777b5d60b209d985d",
-            "sha256": "sha256-PQ9NjhC96XAfFkLKH5coiwe0bcDY8IBu9GRBuMO3frk=",
+            "rev": "41cee1bae2ddbea59eef887a3097b0d91f1c450d",
+            "sha256": "sha256-U+9gWWxnnqP6gInwYnT2liqN8li2aEcdTQ/vyapZ6oQ=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "d2822055ee146adff24bcf7777b5d60b209d985d"
+        "version": "41cee1bae2ddbea59eef887a3097b0d91f1c450d"
     },
     "rexel": {
         "cargoLock": null,
@@ -1408,12 +1429,12 @@
             "name": null,
             "owner": "Christian-SC26",
             "repo": "yabai",
-            "rev": "v7.11.0",
-            "sha256": "sha256-rDvBnTbHw6L4Get6SiXMhHIgYeOv/8zZs2X8D/vwQxg=",
+            "rev": "v7.11.1",
+            "sha256": "sha256-lJXYSvRKCFLLqMBGS58sdEYyCatNJ3shP2NCCQcbN0w=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v7.11.0"
+        "version": "v7.11.1"
     },
     "yabai-zsh-completions": {
         "cargoLock": null,
