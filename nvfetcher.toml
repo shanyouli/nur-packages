@@ -394,3 +394,8 @@ fetch.github = "emacs-taf/etaf"
 [rexel]
 src.github_tag = "dakra/rexel"
 fetch.github = "dakra/rexel"
+
+
+[egfx]
+src.github = "emacs-gfx/egfx"
+fetch.github = "emacs-gfx/egfx"
