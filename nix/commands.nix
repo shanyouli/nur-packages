@@ -104,7 +104,53 @@
               print $"::group::(ansi green_underline)Update source by nvfetcher(ansi reset)..."
               print $env.PWD
               print ...$key_args
-              ${nvfetcher_bin}/bin/nvfetcher ...$key_args -c nvfetcher.toml -o _sources
+              let max_attempts = 3
+              mut attempt = 1
+              mut succeeded = false
+              while ($attempt <= $max_attempts and not $succeeded) {
+                print $"nvfetcher attempt ($attempt)/($max_attempts)..."
+                let result = (do {
+                  ${nvfetcher_bin}/bin/nvfetcher ...$key_args -c nvfetcher.toml -o _sources
+                } | complete)
+                let output = $"($result.stdout)\n($result.stderr)"
+                print $output
+
+                if ($result.exit_code == 0) {
+                  $succeeded = true
+                } else {
+                  let normalized_output = ($output | str downcase)
+                  let network_errors = [
+                    "connection timed out"
+                    "timed out"
+                    "could not resolve host"
+                    "name or service not known"
+                    "network is unreachable"
+                    "connection reset"
+                    "connection refused"
+                    "failed to connect"
+                    "early eof"
+                  ]
+                  let is_network_error = ($network_errors | any {|pattern|
+                    $normalized_output | str contains $pattern
+                  })
+
+                  if (not $is_network_error) {
+                    exit $result.exit_code
+                  }
+
+                  if ($attempt < $max_attempts) {
+                    let delay = $attempt * 20
+                    print $"检测到临时网络错误，($delay) 秒后重试..."
+                    sleep ($delay * 1sec)
+                  }
+                }
+                $attempt += 1
+              }
+
+              if (not $succeeded) {
+                print $"nvfetcher 连续 ($max_attempts) 次执行失败。"
+                exit 1
+              }
               print "::endgroup::"
             }
           '';
