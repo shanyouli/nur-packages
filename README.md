@@ -4,7 +4,7 @@
 
 [![Cachix Cache](https://img.shields.io/badge/cachix-shanyouli-blue.svg)](https://shanyouli.cachix.org)
 
-- LAST_MODIFY: 2026-12-19 09:54:22 UTC
+- LAST_MODIFY: 2026-12-19 10:36:29 UTC
 
 
 ## How to use
@@ -61,12 +61,12 @@
 
 ## packages
 
-Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, total: **85** packages.
+Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, total: **86** packages.
 
 ### common
 
 <details>
-<summary>Default support for <b>aarch64-linux</b>, <b>aarch64-darwin</b> and <b>x86_64-linux</b>. , Total: <b>50</b> packages </summary>
+<summary>Default support for <b>aarch64-linux</b>, <b>aarch64-darwin</b> and <b>x86_64-linux</b>. , Total: <b>51</b> packages </summary>
 
 |name|broken system|version|description|
 |:---|:---|:---|:---|
@@ -84,13 +84,14 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**emureader**](https://codeberg.org/MonadicSheep/emureader)||9.9.20261217|An all-in-one document reader for all formats in Emacs, backed by MuPDF|
 |[**emt**](https://github.com/LuciusChen/emt)||0.12.0|Han word boundaries for Emacs via jieba-rs|
 |[**emacs-packages-etaf**](https://github.com/emacs-taf/etaf)|||ETAF framework and bundled packages|
+|[**herdrel**](https://github.com/ChyuWei/herdrel)||0.2.2|Emacs frontend for persistent Herdr Core terminals and AI agents|
 |[**rexel**](https://github.com/dakra/rexel)||0.8.0|Rex multiplexer client for Emacs, built on Ghostel|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.2-rc1|Extensible, customizable GNU text editor|
 |[**emt-module**](https://github.com/LuciusChen/emt)||0.12.0|Rust dynamic module for the emt Emacs package|
 |[**fav**](https://github.com/kingwingfly/fav)||1.4.0|Back up your favorite bilibili resources with CLI|
 |[**fisher**](https://github.com/jorgebucaran/fisher)||4.4.8|A plugin manager for Fish|
 |[**flexfox**](https://github.com/yuuqilin/FlexFox)||7.1.3|Firefox Chrome css|
-|[**jcode**](https://github.com/1jehuang/jcode)||1.11.2|Coding Agent Harness|
+|[**jcode**](https://github.com/1jehuang/jcode)||1.11.4|Coding Agent Harness|
 |[**antifennel**](https://git.sr.ht/~technomancy/antifennel)||20260926|Turn Lua code into Fennel code|
 |[**jeejah**](https://gitlab.com/technomancy/jeejah)||0.3.2-1|An nREPL server|
 |[**manix**](https://github.com/kaii-zen/manix/tree/master)||20210728|A fast CLI documentation searcher for Nix|
