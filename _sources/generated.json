@@ -228,7 +228,7 @@
     },
     "egaf": {
         "cargoLock": null,
-        "date": "20261216",
+        "date": "20261218",
         "extract": null,
         "name": "egaf",
         "passthru": null,
@@ -240,16 +240,16 @@
             "name": null,
             "owner": "emacs-gfx",
             "repo": "egaf",
-            "rev": "860bb57a4393b4d1d75a7a673766f6de82fa0f4d",
-            "sha256": "sha256-MBl3ArEFsOZipWBQ8uq1KiWVvd9tTQ27/85tHh9QaFA=",
+            "rev": "19f5a3f5d78674546bd0b2da97dd836aa4f587df",
+            "sha256": "sha256-HJzu9vrVl5uQwFUyvvYkpWdRREO6nynioQkljpYQT78=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "860bb57a4393b4d1d75a7a673766f6de82fa0f4d"
+        "version": "19f5a3f5d78674546bd0b2da97dd836aa4f587df"
     },
     "egfx": {
         "cargoLock": null,
-        "date": "20261216",
+        "date": "20261219",
         "extract": null,
         "name": "egfx",
         "passthru": null,
@@ -261,16 +261,16 @@
             "name": null,
             "owner": "emacs-gfx",
             "repo": "egfx",
-            "rev": "58707e06ce560d2f502054f3ad95546a7c0d6938",
-            "sha256": "sha256-beBzjOa9ip8WBkpLX8QXbzMa+mXPKt/HQ2yI/ymGcKE=",
+            "rev": "fa176f25d303b522c88094d7e1037d2a8106f344",
+            "sha256": "sha256-Pz4jURrWKP254HWDL6HstugBqcM6KV9efWuwlTej7Hs=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "58707e06ce560d2f502054f3ad95546a7c0d6938"
+        "version": "fa176f25d303b522c88094d7e1037d2a8106f344"
     },
     "egfx-browser": {
         "cargoLock": null,
-        "date": "20261216",
+        "date": "20261219",
         "extract": null,
         "name": "egfx-browser",
         "passthru": null,
@@ -282,12 +282,12 @@
             "name": null,
             "owner": "emacs-gfx",
             "repo": "egfx-browser",
-            "rev": "775666022b196ba53a3e1ff74578855ca19b0054",
-            "sha256": "sha256-Th1hoeriay8nyiKCQ4JlyQWP7P+kk6G01nVPXmOTZ2U=",
+            "rev": "414b406900db5d0d475bea8b13066b62cc030b0d",
+            "sha256": "sha256-kbpMcY1CJUULyx8FtPHQeU7/OgRrz18AHM4Oritiqb4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "775666022b196ba53a3e1ff74578855ca19b0054"
+        "version": "414b406900db5d0d475bea8b13066b62cc030b0d"
     },
     "elog": {
         "cargoLock": null,
@@ -312,7 +312,7 @@
     },
     "emacs-reader": {
         "cargoLock": null,
-        "date": "20261208",
+        "date": "20261217",
         "extract": null,
         "name": "emacs-reader",
         "passthru": null,
@@ -322,13 +322,13 @@
             "fetchSubmodules": false,
             "leaveDotGit": false,
             "name": null,
-            "rev": "6340eb96122deb4b5d42d79f2cc77bce6779e090",
-            "sha256": "sha256-giF32Uq95sMrNpiwUn6k/p29aOLOEpgTflDQqROoZW4=",
+            "rev": "302b500a0b9e8cd8270b655e4713301f8d18236c",
+            "sha256": "sha256-HWnfv15tJpfHIk8wUspD+RQj48NWbAgfMnbMpgbzP18=",
             "sparseCheckout": [],
             "type": "git",
             "url": "https://codeberg.org/MonadicSheep/emureader"
         },
-        "version": "6340eb96122deb4b5d42d79f2cc77bce6779e090"
+        "version": "302b500a0b9e8cd8270b655e4713301f8d18236c"
     },
     "emacs30.ns-mac-input-source": {
         "cargoLock": null,
@@ -347,7 +347,7 @@
     },
     "emacs30.role-patch": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "extract": null,
         "name": "emacs30.role-patch",
         "passthru": null,
@@ -356,13 +356,13 @@
             "name": null,
             "sha256": "sha256-H4Qj6n5uZsmsbdjjexGZctqhJk3gAXKiSnmnEO/LgTA=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-28/fix-window-role.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/4a8ccd234ee83e6fac7167f54d30e5359278a095/patches/emacs-28/fix-window-role.patch"
         },
-        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
+        "version": "4a8ccd234ee83e6fac7167f54d30e5359278a095"
     },
     "emacs30.round-undecorated-frame": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "extract": null,
         "name": "emacs30.round-undecorated-frame",
         "passthru": null,
@@ -371,13 +371,13 @@
             "name": null,
             "sha256": "sha256-fjnmlM6dylDbcsCb5ELBJ40ZANacJALyiXQq6ujqTD4=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-30/round-undecorated-frame.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/4a8ccd234ee83e6fac7167f54d30e5359278a095/patches/emacs-30/round-undecorated-frame.patch"
         },
-        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
+        "version": "4a8ccd234ee83e6fac7167f54d30e5359278a095"
     },
     "emacs30.system-appearance": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "extract": null,
         "name": "emacs30.system-appearance",
         "passthru": null,
@@ -386,13 +386,13 @@
             "name": null,
             "sha256": "sha256-nrPOgGQAJb/5brrrWJNDARY2jWNJ9OsMtO+LPVhHfbY=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-30/system-appearance.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/4a8ccd234ee83e6fac7167f54d30e5359278a095/patches/emacs-30/system-appearance.patch"
         },
-        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
+        "version": "4a8ccd234ee83e6fac7167f54d30e5359278a095"
     },
     "emacs31.fix-ns-x-colors": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "extract": null,
         "name": "emacs31.fix-ns-x-colors",
         "passthru": null,
@@ -401,13 +401,13 @@
             "name": null,
             "sha256": "sha256-nl0+JqjTiNOgALaX1YJ2lkXKk61Ze0ETdE3rpLiai54=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/fix-ns-x-colors.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/4a8ccd234ee83e6fac7167f54d30e5359278a095/patches/emacs-31/fix-ns-x-colors.patch"
         },
-        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
+        "version": "4a8ccd234ee83e6fac7167f54d30e5359278a095"
     },
     "emacs31.ns-mac-input-source": {
         "cargoLock": null,
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "extract": null,
         "name": "emacs31.ns-mac-input-source",
         "passthru": null,
@@ -416,13 +416,13 @@
             "name": null,
             "sha256": "sha256-mf77qesHJXQ6kBzZXg3rV1GT4dJYCUy1bMusN62g/6I=",
             "type": "url",
-            "url": "https://github.com/LuciusChen/.emacs.d/raw/9f01dca97536649f3a2c7acba3ebb4fb03e0aa71/scripts/macos/patches/emacs-31/ns-mac-input-source.patch"
+            "url": "https://github.com/LuciusChen/.emacs.d/raw/81d9831d85068f593453183f956b9ac74aab0357/scripts/macos/patches/emacs-31/ns-mac-input-source.patch"
         },
-        "version": "9f01dca97536649f3a2c7acba3ebb4fb03e0aa71"
+        "version": "81d9831d85068f593453183f956b9ac74aab0357"
     },
     "emacs31.round-undecorated-frame": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "extract": null,
         "name": "emacs31.round-undecorated-frame",
         "passthru": null,
@@ -431,13 +431,13 @@
             "name": null,
             "sha256": "sha256-yUMKHq2B4xOz0od/9vgET7KUQe7MfMQgAFFdfI7GOA8=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/round-undecorated-frame.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/4a8ccd234ee83e6fac7167f54d30e5359278a095/patches/emacs-31/round-undecorated-frame.patch"
         },
-        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
+        "version": "4a8ccd234ee83e6fac7167f54d30e5359278a095"
     },
     "emacs31.system-appearance": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "extract": null,
         "name": "emacs31.system-appearance",
         "passthru": null,
@@ -446,13 +446,13 @@
             "name": null,
             "sha256": "sha256-Uyg1A9te0oh+nXM7qq+A8sgQ5mjngumIvaWFWgsevrQ=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/system-appearance.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/4a8ccd234ee83e6fac7167f54d30e5359278a095/patches/emacs-31/system-appearance.patch"
         },
-        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
+        "version": "4a8ccd234ee83e6fac7167f54d30e5359278a095"
     },
     "emacs32.fix-ns-x-colors": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "extract": null,
         "name": "emacs32.fix-ns-x-colors",
         "passthru": null,
@@ -461,13 +461,13 @@
             "name": null,
             "sha256": "sha256-nl0+JqjTiNOgALaX1YJ2lkXKk61Ze0ETdE3rpLiai54=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/fix-ns-x-colors.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/4a8ccd234ee83e6fac7167f54d30e5359278a095/patches/emacs-31/fix-ns-x-colors.patch"
         },
-        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
+        "version": "4a8ccd234ee83e6fac7167f54d30e5359278a095"
     },
     "emacs32.ns-mac-input-source": {
         "cargoLock": null,
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "extract": null,
         "name": "emacs32.ns-mac-input-source",
         "passthru": null,
@@ -476,13 +476,13 @@
             "name": null,
             "sha256": "sha256-cYtdtNFE/D73ust2oh34/8O9aA9PNvmrmvIMJiIV7gk=",
             "type": "url",
-            "url": "https://github.com/LuciusChen/.emacs.d/raw/9f01dca97536649f3a2c7acba3ebb4fb03e0aa71/scripts/macos/patches/emacs-32/ns-mac-input-source.patch"
+            "url": "https://github.com/LuciusChen/.emacs.d/raw/81d9831d85068f593453183f956b9ac74aab0357/scripts/macos/patches/emacs-32/ns-mac-input-source.patch"
         },
-        "version": "9f01dca97536649f3a2c7acba3ebb4fb03e0aa71"
+        "version": "81d9831d85068f593453183f956b9ac74aab0357"
     },
     "emacs32.round-undecorated-frame": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "extract": null,
         "name": "emacs32.round-undecorated-frame",
         "passthru": null,
@@ -491,13 +491,13 @@
             "name": null,
             "sha256": "sha256-yUMKHq2B4xOz0od/9vgET7KUQe7MfMQgAFFdfI7GOA8=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/round-undecorated-frame.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/4a8ccd234ee83e6fac7167f54d30e5359278a095/patches/emacs-31/round-undecorated-frame.patch"
         },
-        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
+        "version": "4a8ccd234ee83e6fac7167f54d30e5359278a095"
     },
     "emacs32.system-appearance": {
         "cargoLock": null,
-        "date": "2026-12-16",
+        "date": "2026-12-19",
         "extract": null,
         "name": "emacs32.system-appearance",
         "passthru": null,
@@ -506,9 +506,9 @@
             "name": null,
             "sha256": "sha256-Uyg1A9te0oh+nXM7qq+A8sgQ5mjngumIvaWFWgsevrQ=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/9a56c32db56b8c4021ae619666e9674bd46c0d9e/patches/emacs-31/system-appearance.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/4a8ccd234ee83e6fac7167f54d30e5359278a095/patches/emacs-31/system-appearance.patch"
         },
-        "version": "9a56c32db56b8c4021ae619666e9674bd46c0d9e"
+        "version": "4a8ccd234ee83e6fac7167f54d30e5359278a095"
     },
     "emacsclient": {
         "cargoLock": null,
@@ -685,7 +685,7 @@
     "jcode": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-aLokMFEVNJzIU3KUlK1aKYnvq11Rz7YSqZN8H1NP5Ik=/Cargo.lock",
+                "sha256-OPTyMrIlrY+acevIjQ6MK1Nzu_9_J3HQdqT7rf8CLJE=/Cargo.lock",
                 {
                     "agentgrep-0.2.0": "sha256-e8g+tFbrCygxqZHhsZzo7dTdVI/rCGR0qIZp4IzouGs=",
                     "mermaid-rs-renderer-0.3.1": "sha256-uekh1vJ19dAPP7+4PiqSlJizApZLpDhBWBoyN+fgS9s="
@@ -704,12 +704,12 @@
             "name": null,
             "owner": "1jehuang",
             "repo": "jcode",
-            "rev": "v1.9.0",
-            "sha256": "sha256-aLokMFEVNJzIU3KUlK1aKYnvq11Rz7YSqZN8H1NP5Ik=",
+            "rev": "v1.11.2",
+            "sha256": "sha256-OPTyMrIlrY+acevIjQ6MK1Nzu/9/J3HQdqT7rf8CLJE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.9.0"
+        "version": "v1.11.2"
     },
     "jeejah": {
         "cargoLock": null,
@@ -802,11 +802,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-qDb5bNWbXmsg/4J0ZEBC/3YlJY69KFobm/DD7wnD6Yo=",
+            "sha256": "sha256-6sX3GHH514bfCkd4zMtYG4Ik4+Y5sRobgaDYhxjqmM8=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-TTF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-1bd275a/MapleMono-TTF.zip"
         },
-        "version": "8-f4c5780"
+        "version": "8-1bd275a"
     },
     "maple-mono-cn": {
         "cargoLock": null,
@@ -817,11 +817,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-7MqNeq0dfdzeryLxE8tk8eCjmD3+tfww0rojX4eQZhU=",
+            "sha256": "sha256-FFFJpniq/iOTCTq1x5i396QRKplUJoooZrFyduH5Qvs=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-CN.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-1bd275a/MapleMono-CN.zip"
         },
-        "version": "8-f4c5780"
+        "version": "8-1bd275a"
     },
     "maple-mono-cn-vf": {
         "cargoLock": null,
@@ -832,11 +832,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-smd05igRi32ufTwReBhap0Kqop4ajKi+bqPt/uaAfuw=",
+            "sha256": "sha256-MOH4q+B5xMMIclQNmJEJ1MGTN8V6MgIY8PRmUrFYl20=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-CN-VF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-1bd275a/MapleMono-CN-VF.zip"
         },
-        "version": "8-f4c5780"
+        "version": "8-1bd275a"
     },
     "maple-mono-nf": {
         "cargoLock": null,
@@ -847,11 +847,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-PUAMhsp/RlkNViLv2zbttu8Uk2g6vApQVJAiHuefu8Y=",
+            "sha256": "sha256-oDGo5agQwtwRYzOcGpACjQ50bVG5i2AFGh1jNOugKKI=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-1bd275a/MapleMono-NF.zip"
         },
-        "version": "8-f4c5780"
+        "version": "8-1bd275a"
     },
     "maple-mono-nf-cn": {
         "cargoLock": null,
@@ -862,11 +862,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-+56oE/BGRNVvx9Ayr9QnQCq6xvDOZUlSJGp9RWF9c9Q=",
+            "sha256": "sha256-VDRkWbG1Y2rrFN5DcTQyc5X1R6yK8XFKAA4vhXF/v+w=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF-CN.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-1bd275a/MapleMono-NF-CN.zip"
         },
-        "version": "8-f4c5780"
+        "version": "8-1bd275a"
     },
     "maple-mono-nf-cn-vf": {
         "cargoLock": null,
@@ -877,11 +877,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-f75WDpypiwEtmx6SWEfUYYLsUzsxQsOI1d8192eUGMI=",
+            "sha256": "sha256-51sYONaENvcCbfgmRsxkQG7gj1XyPwjfJgH3HRoKBjk=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF-CN-VF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-1bd275a/MapleMono-NF-CN-VF.zip"
         },
-        "version": "8-f4c5780"
+        "version": "8-1bd275a"
     },
     "maple-mono-nf-vf": {
         "cargoLock": null,
@@ -892,11 +892,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-xOgcsJFIr/PWo1cvYTCiA3vV32GzybHQD2Fz2+x9Dtg=",
+            "sha256": "sha256-p9xUWcLSuvRwKq9T6yONkklqN8wg6nz06rxuZXk8+W8=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-NF-VF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-1bd275a/MapleMono-NF-VF.zip"
         },
-        "version": "8-f4c5780"
+        "version": "8-1bd275a"
     },
     "maple-mono-vf": {
         "cargoLock": null,
@@ -907,11 +907,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-E3GGo5aLlCIBQPvUuyMDoTCDssw0oMv6GD4USpney0I=",
+            "sha256": "sha256-BEp/RLw2CFMjAjT2KbhexcDvtxJ+jOq3MZwO4/pm49M=",
             "type": "url",
-            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-f4c5780/MapleMono-VF.zip"
+            "url": "https://github.com/shanyouli/maple-mono-action/releases/download/v8-1bd275a/MapleMono-VF.zip"
         },
-        "version": "8-f4c5780"
+        "version": "8-1bd275a"
     },
     "mkalias": {
         "cargoLock": {
@@ -1167,7 +1167,7 @@
     },
     "pyfreeproxy": {
         "cargoLock": null,
-        "date": "20261215",
+        "date": "20261219",
         "extract": null,
         "name": "pyfreeproxy",
         "passthru": null,
@@ -1179,12 +1179,12 @@
             "name": null,
             "owner": "CharlesPikachu",
             "repo": "freeproxy",
-            "rev": "41cee1bae2ddbea59eef887a3097b0d91f1c450d",
-            "sha256": "sha256-U+9gWWxnnqP6gInwYnT2liqN8li2aEcdTQ/vyapZ6oQ=",
+            "rev": "062936d6ee5e5e2f6a3dadcd6b3a0750b62fe44a",
+            "sha256": "sha256-oeYrXndKhj7QLvR17FiUozGU/Ly+OnObosMtSuXdFzk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "41cee1bae2ddbea59eef887a3097b0d91f1c450d"
+        "version": "062936d6ee5e5e2f6a3dadcd6b3a0750b62fe44a"
     },
     "rexel": {
         "cargoLock": null,
@@ -1200,12 +1200,12 @@
             "name": null,
             "owner": "dakra",
             "repo": "rexel",
-            "rev": "v0.7.0",
-            "sha256": "sha256-U1D4BI4YwpwpcyER8AgIQdRsbjZcJyXRaVGkeCmuLXg=",
+            "rev": "v0.8.0",
+            "sha256": "sha256-S2clu9c15kH2oF13mmHSOHtEaCT+xqAReA1y1bj4hCs=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v0.7.0"
+        "version": "v0.8.0"
     },
     "rime-frost": {
         "cargoLock": null,
