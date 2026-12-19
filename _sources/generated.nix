@@ -396,6 +396,17 @@
       sha256 = "sha256-LF2una3p/cxcB+hQ99uKY/km6HUyWP9pk1gFZR/8l3k=";
     };
   };
+  herdrel = {
+    pname = "herdrel";
+    version = "v0.2.2";
+    src = fetchFromGitHub {
+      owner = "ChyuWei";
+      repo = "herdrel";
+      rev = "v0.2.2";
+      fetchSubmodules = false;
+      sha256 = "sha256-hpLs/+tfV/3ztRJDjBZBlFrKcQlRYqyX5jRFFUB/nKM=";
+    };
+  };
   httpx = {
     pname = "httpx";
     version = "0.29.0";
@@ -409,16 +420,16 @@
   };
   jcode = {
     pname = "jcode";
-    version = "v1.11.2";
+    version = "v1.11.4";
     src = fetchFromGitHub {
       owner = "1jehuang";
       repo = "jcode";
-      rev = "v1.11.2";
+      rev = "v1.11.4";
       fetchSubmodules = false;
-      sha256 = "sha256-OPTyMrIlrY+acevIjQ6MK1Nzu/9/J3HQdqT7rf8CLJE=";
+      sha256 = "sha256-ceXbIZbWeliJwAQ0K1cvmF4uJiBiXEhAljt6mIHH/1U=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-OPTyMrIlrY+acevIjQ6MK1Nzu_9_J3HQdqT7rf8CLJE=/Cargo.lock";
+      lockFile = ./. + "/sha256-ceXbIZbWeliJwAQ0K1cvmF4uJiBiXEhAljt6mIHH_1U=/Cargo.lock";
       outputHashes = {
         "agentgrep-0.2.0" = "sha256-e8g+tFbrCygxqZHhsZzo7dTdVI/rCGR0qIZp4IzouGs=";
         "mermaid-rs-renderer-0.3.1" = "sha256-uekh1vJ19dAPP7+4PiqSlJizApZLpDhBWBoyN+fgS9s=";
