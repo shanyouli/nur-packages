@@ -1,0 +1,21 @@
+{
+  "version": "3.1.5",
+  "platforms": {
+    "x86_64-linux": {
+      "asset": "aria2-next-3.1.5-linux-x86_64",
+      "sha256": "628dc97a0b467e108050e8a454b88ec9e94014605bbc1145a458a9a2de64f119"
+    },
+    "aarch64-linux": {
+      "asset": "aria2-next-3.1.5-linux-aarch64",
+      "sha256": "726910b2a0d40579e47bbdfb3223d29d2d64c15c0f41fa6cd1eca28eaa779416"
+    },
+    "x86_64-darwin": {
+      "asset": "aria2-next-3.1.5-macos-x86_64",
+      "sha256": "7a485afb828acdf2f5f71c01ece36438ca3ed9b9107e30ad279a4ce94171a4c4"
+    },
+    "aarch64-darwin": {
+      "asset": "aria2-next-3.1.5-macos-arm64",
+      "sha256": "df0b332608e27d998bc0b4be3dbd1e41d62cd141d4a446d24ccd156e39e94bca"
+    }
+  }
+}
