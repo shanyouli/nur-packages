@@ -42,9 +42,9 @@
     "pname": "violentmonkey"
   },
   "styl-us": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5307848/styl_us-2.4.19.xpi",
-    "version": "2.4.19",
-    "sha256": "07wl8wzws3sa8ncwn35rvp9xicwmjjnqf4r270qphlpk5x4bfq9j",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5439920/styl_us-2.4.20.xpi",
+    "version": "2.4.20",
+    "sha256": "0bv3xw63vcs77z8ghqfpsj237c4239z05smvig6l1raw8zg8xn0w",
     "pname": "styl-us"
   },
   "privacy-pass": {
@@ -54,21 +54,21 @@
     "pname": "privacy-pass"
   },
   "ublock-origin": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi",
-    "version": "1.77.4",
-    "sha256": "0jmpqkgnj7sd1ybn1qwramn8dy57yx905s93jiijm86mcfw55zaz",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5456990/ublock_origin-1.78.2.xpi",
+    "version": "1.78.2",
+    "sha256": "1zhhin0l4wfnmmq60kfjnnb34cqpa26gjnzy30rm9csh6ajvfalf",
     "pname": "ublock-origin"
   },
   "immersive-translate": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5281574/immersive_translate-1.35.4.xpi",
-    "version": "1.35.4",
-    "sha256": "1a0phglndq6c4ilhq6vicv7vpmw9ljqfpnmm23q677h8qsvr2bwd",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5407171/immersive_translate-1.36.5.xpi",
+    "version": "1.36.5",
+    "sha256": "0hfs0dwdm2pyi8bpbbmc8a4djl52753j9x2v1kddicc0c9a7hf4l",
     "pname": "immersive-translate"
   },
   "darkreader": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5370005/darkreader-4.9.137.xpi",
-    "version": "4.9.137",
-    "sha256": "0ggyjz1h2blab5d6g5x58lkjlbb5cddzfsysskqwks7xdx8dl1ip",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5448875/darkreader-4.9.138.xpi",
+    "version": "4.9.138",
+    "sha256": "1523qbl03y1s5gc67vibmp8v82211iybylwkm70vvqixdrjrrp50",
     "pname": "darkreader"
   },
   "chrome-mask": {
@@ -90,15 +90,15 @@
     "pname": "easy-image-blocker"
   },
   "kiss-translator": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5363974/kiss_translator-2.2.8.xpi",
-    "version": "2.2.8",
-    "sha256": "1jm0h2gj0yd5q709hs39l55szmnimczg3xj06yc9x6zzpgi9bzv2",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5431692/kiss_translator-2.2.10.xpi",
+    "version": "2.2.10",
+    "sha256": "05lcj4pcwby71dkfiaj3yh4hgkf744079njsx1r6is4hfci2xmij",
     "pname": "kiss-translator"
   },
   "raindropio": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/4570192/raindropio-6.6.91.xpi",
-    "version": "6.6.91",
-    "sha256": "1r6imqp0sfddfvxk49kxk7gymdjk8bs2fc8093k4233gyvzsafk4",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5426304/raindropio-6.8.11.xpi",
+    "version": "6.8.11",
+    "sha256": "13pafywav2zwnimil2rfnrdhzpv9licbcv7xmzrr3g1mx6pac77f",
     "pname": "raindropio"
   }
 }
