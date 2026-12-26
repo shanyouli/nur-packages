@@ -4,7 +4,7 @@
 
 [![Cachix Cache](https://img.shields.io/badge/cachix-shanyouli-blue.svg)](https://shanyouli.cachix.org)
 
-- LAST_MODIFY: 2026-12-25 06:59:47 UTC
+- LAST_MODIFY: 2026-12-26 06:42:26 UTC
 
 
 ## How to use
@@ -83,12 +83,12 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**egfx-browser**](https://github.com/emacs-gfx/egfx-browser)||9.9.20261224|Native OS WebView browser embedded inside GNU Emacs|
 |[**elog**](https://github.com/Kinneyzhang/elog)||9.9.20251217|A powerful logging system for Emacs Lisp inspired by Log4j, Winston and loguru|
 |[**emureader**](https://codeberg.org/MonadicSheep/emureader)||9.9.20261217|An all-in-one document reader for all formats in Emacs, backed by MuPDF|
-|[**emt**](https://github.com/LuciusChen/emt)||0.12.2|Han word boundaries for Emacs via jieba-rs|
+|[**emt**](https://github.com/LuciusChen/emt)||0.12.3|Han word boundaries for Emacs via jieba-rs|
 |[**emacs-packages-etaf**](https://github.com/emacs-taf/etaf)|||ETAF framework and bundled packages|
 |[**herdrel**](https://github.com/ChyuWei/herdrel)||0.2.2|Emacs frontend for persistent Herdr Core terminals and AI agents|
 |[**rexel**](https://github.com/dakra/rexel)||0.8.0|Rex multiplexer client for Emacs, built on Ghostel|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.2-rc1|Extensible, customizable GNU text editor|
-|[**emt-module**](https://github.com/LuciusChen/emt)||0.12.2|Rust dynamic module for the emt Emacs package|
+|[**emt-module**](https://github.com/LuciusChen/emt)||0.12.3|Rust dynamic module for the emt Emacs package|
 |[**fav**](https://github.com/kingwingfly/fav)||1.4.0|Back up your favorite bilibili resources with CLI|
 |[**fisher**](https://github.com/jorgebucaran/fisher)||5.0.0|A plugin manager for Fish|
 |[**flexfox**](https://github.com/yuuqilin/FlexFox)||7.1.3|Firefox Chrome css|
@@ -155,18 +155,18 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**auto-tab-discard**](https://webextension.org/listing/tab-discard.html)||0.7.7|Dark Reader Chrome and Firefox extension|
 |[**browserpass-ce**](https://github.com/browserpass/browserpass-extension)||3.13.0|Browserpass is a browser extension for Firefox and Chrome to retrieve login details from zx2c4's pass (<a href="https://prod.outgoing.prod.webservices.mozgcp.net/v1/fcd8dcb23434c51a78197a1c25d3e2277aa1bc764c827b4b4726ec5a5657eb64/http%3A//passwordstore.org" rel="nofollow">passwordstore.org</a>) straight from your browser. Tags: passwordstore, password store, password manager, passwordmanager, gpg|
 |[**chrome-mask**](https://github.com/denschub/chrome-mask)||11.0.0|Makes Firefox wear a mask to look like Chrome.|
-|[**darkreader**](https://darkreader.org/)||4.9.137|Dark Reader Chrome and Firefox extension|
+|[**darkreader**](https://darkreader.org/)||4.9.138|Dark Reader Chrome and Firefox extension|
 |[**download-with-aria2**](https://github.com/jc3213/download_with_aria2)||5.0.0.4343|Browser extension for aria2c json-rpc |
 |[**easy-image-blocker**](https://addons.mozilla.org/en-US/firefox/addon/easy-image-blocker/)||3.1.5|Easy Image Blocker is the Add-on to control the loading of the image.|
-|[**immersive-translate**](https://immersivetranslate.com/)||1.35.4|Immersive Dual Web Page Translation Extension |
-|[**kiss-translator**](https://github.com/fishjar/kiss-translator)||2.2.8|Simple, open source bilingual translation extension & Greasemonkey script|
+|[**immersive-translate**](https://immersivetranslate.com/)||1.36.5|Immersive Dual Web Page Translation Extension |
+|[**kiss-translator**](https://github.com/fishjar/kiss-translator)||2.2.10|Simple, open source bilingual translation extension & Greasemonkey script|
 |[**noscript**](https://noscript.net/)||13.6.40|NoScript Security Suite|
 |[**privacy-pass**](https://github.com/cloudflare/pp-browser-extension)||4.0.2|Client for Privacy Pass protocol providing unlinkable cryptographic tokens|
-|[**raindropio**](https://app.raindrop.io/)||6.6.91|All-in-one bookmark manager|
+|[**raindropio**](https://app.raindrop.io/)||6.8.11|All-in-one bookmark manager|
 |[**sidebery**](https://github.com/mbnuqw/sidebery)||5.7.0|Firefox extension for managing tabs and bookmarks in sidebar|
-|[**styl-us**](https://add0n.com/stylus.html)||2.4.19|Stylus - Userstyles Manager|
+|[**styl-us**](https://add0n.com/stylus.html)||2.4.20|Stylus - Userstyles Manager|
 |[**surfingkeys_ff**](https://github.com/brookhong/Surfingkeys)||1.19.5|Map your keys for web surfing, expand your browser with javascript and keyboard. |
-|[**ublock-origin**](https://github.com/gorhill/uBlock)||1.77.4|uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. |
+|[**ublock-origin**](https://github.com/gorhill/uBlock)||1.78.2|uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. |
 |[**user-agent-string-switcher**](https://add0n.com/useragent-switcher.html)||0.7.3|User-Agent Switcher and Manager|
 |[**violentmonkey**](https://violentmonkey.github.io)||2.50.0|An open source userscript manager.|
 |[**zeroomega**](https://github.com/zero-peak/ZeroOmega)||3.5.2| Manage and switch between multiple proxies quickly & easily.|
@@ -181,7 +181,7 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |:---|:---|:---|:---|
 |[**alive-progress**](None)||3.3.0|None|
 |[**musicdl**](https://github.com/CharlesPikachu/musicdl)||20261120|A lightweight music downloader written in pure python.|
-|[**pyfreeproxy**](https://github.com/CharlesPikachu/freeproxy)||20261224|FreeProxy: Collecting free proxies from internet|
+|[**pyfreeproxy**](https://github.com/CharlesPikachu/freeproxy)||20261225|FreeProxy: Collecting free proxies from internet|
 |[**sd**](None)||20261208|My system command line|
 |[**websocket-bridge-python**](None)||0.0.2|None|
 </details>
