@@ -372,8 +372,8 @@ fetch.git = "https://gitlab.com/technomancy/jeejah"
 
 #### emacs packages
 [emureader]
-src.git = "https://codeberg.org/MonadicSheep/emureader.git"
-git.date_format = "%Y%m%d"
+src.webpage = "https://codeberg.org/api/v1/repos/MonadicSheep/emureader/branches/master"
+src.regex = '"id"\s*:\s*"([0-9a-f]{40})"'
 fetch.git = "https://codeberg.org/MonadicSheep/emureader.git"
 
 [emt]
