@@ -372,9 +372,9 @@ fetch.git = "https://gitlab.com/technomancy/jeejah"
 
 #### emacs packages
 [emureader]
-src.git = "https://codeberg.org/MonadicSheep/emureader"
+src.git = "https://codeberg.org/MonadicSheep/emureader.git"
 git.date_format = "%Y%m%d"
-fetch.git = "https://codeberg.org/MonadicSheep/emureader"
+fetch.git = "https://codeberg.org/MonadicSheep/emureader.git"
 
 [emt]
 src.github = "LuciusChen/emt"

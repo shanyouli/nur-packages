@@ -11,3 +11,4 @@
 ## 2026-12-28
 
 - 修复 `egfx-browser` 的 Linux WebKitGTK 4.1 运行时查找：声明运行时依赖，并为原生 ELF 组件写入 store 路径 `RUNPATH`。
+- 将 `emureader` 版本检查改为读取 Codeberg 分支 API 返回的 commit hash，绕过 nvchecker 的 Git 源检查失败。
