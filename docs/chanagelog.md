@@ -11,4 +11,4 @@
 ## 2026-12-28
 
 - 修复 `egfx-browser` 的 Linux WebKitGTK 4.1 运行时查找：声明运行时依赖，并为原生 ELF 组件写入 store 路径 `RUNPATH`。
-- 将 `emureader` 版本检查改为读取 Codeberg 分支 API 返回的 commit hash，保留 Git 源码抓取，并移除仅对 Git 版本源生效的 `git.date_format`；此方案仍需 CI 验证。
+- `emureader` 通过 Codeberg 分支 API 获取 commit hash，并改用对应源码归档下载，避免 `nix-prefetch-git` 的 Git fetch。
