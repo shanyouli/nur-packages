@@ -371,7 +371,7 @@ fetch.git = "https://gitlab.com/technomancy/jeejah"
 # fetch.tarball = "https://gitlab.com/technomancy/jeejah/-/archive/$ver/jeejah-$ver.tar"
 
 #### emacs packages
-[emacs-reader]
+[emureader]
 src.git = "https://codeberg.org/MonadicSheep/emureader"
 git.date_format = "%Y%m%d"
 fetch.git = "https://codeberg.org/MonadicSheep/emureader"

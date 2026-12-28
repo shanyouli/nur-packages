@@ -118,7 +118,7 @@
                 if ($result.exit_code == 0) {
                   $succeeded = true
                 } else {
-                  let normalized_output = ($output | str downcase)
+                  let normalized_output = ($output | str lowercase)
                   let network_errors = [
                     "connection timed out"
                     "timed out"
