@@ -3,30 +3,12 @@
   gnumake,
   lib,
   melpaBuild,
-  posframe,
   runCommand,
   source,
   stdenv,
 }:
 let
-  packageNames = [
-    "ecss"
-    "ekp"
-    "ebox"
-    "etaf"
-    "etaf-ui"
-    "etaf-gamekit"
-    "etaf-posframe"
-    "etaf-ext"
-    "etaf-db"
-    "etaf-install"
-    "etaf-hints"
-    "etaf-highlight"
-    "etaf-translate"
-    "etaf-export"
-    "etaf-doc"
-    "etaf-manual"
-  ];
+  packageNames = builtins.attrNames packageDependencies;
   hasPortableNativeBuild = stdenv.hostPlatform.isLinux || stdenv.hostPlatform.isDarwin;
   packageDependencies = {
     ecss = [ ];
@@ -43,54 +25,16 @@ let
       "etaf"
       "ebox"
     ];
-    etaf-gamekit = [
-      "etaf"
-      "etaf-ui"
-    ];
-    etaf-posframe = [
-      "etaf"
-      "etaf-ui"
-    ];
+    etaf-gamekit = [ "etaf" ];
     etaf-ext = [
       "etaf"
       "etaf-ui"
-      "etaf-posframe"
     ];
-    etaf-db = [ "etaf" ];
     etaf-install = [ ];
-    etaf-hints = [
-      "etaf-ext"
+    etaf-doc = [ "etaf" ];
+    etaf-media = [
       "etaf"
-      "etaf-ui"
       "ebox"
-    ];
-    etaf-highlight = [
-      "etaf-ext"
-      "etaf"
-      "etaf-ui"
-      "ebox"
-    ];
-    etaf-translate = [
-      "etaf-ext"
-      "etaf"
-      "etaf-ui"
-      "etaf-db"
-      "ebox"
-    ];
-    etaf-export = [
-      "etaf-ext"
-      "etaf"
-      "etaf-ui"
-      "ebox"
-    ];
-    etaf-doc = [
-      "etaf"
-      "etaf-ui"
-    ];
-    etaf-manual = [
-      "etaf"
-      "etaf-ui"
-      "etaf-doc"
     ];
   };
   buildPackage =
@@ -101,9 +45,7 @@ let
         ename = name;
         inherit (source) version src;
         sourceRoot = "source/packages/${name}";
-        packageRequires =
-          map (dependency: packages.${dependency}) packageDependencies.${name}
-          ++ lib.optional (name == "etaf-posframe") posframe;
+        packageRequires = map (dependency: packages.${dependency}) packageDependencies.${name};
         files = ''
           (:defaults
             ("lisp" "lisp/*.el")
@@ -130,6 +72,7 @@ let
 in
 runCommand "etaf-packages-${source.version}"
   {
+    passthru.packages = packageBuilds;
     meta = {
       homepage = "https://github.com/emacs-taf/etaf";
       description = "ETAF framework and bundled packages";

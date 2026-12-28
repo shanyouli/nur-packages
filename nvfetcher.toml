@@ -390,6 +390,16 @@ src.git = "https://github.com/emacs-taf/etaf"
 git.date_format = "%Y%m%d"
 fetch.github = "emacs-taf/etaf"
 
+[etaf-manual]
+src.git = "https://github.com/emacs-taf/etaf-manual"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-taf/etaf-manual"
+
+[etaf-translate]
+src.git = "https://github.com/emacs-taf/etaf-translate"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-taf/etaf-translate"
+
 [rexel]
 src.github_tag = "dakra/rexel"
 fetch.github = "dakra/rexel"
