@@ -31,7 +31,10 @@ let
   packageDependencies = {
     ecss = [ ];
     ekp = [ ];
-    ebox = [ "ecss" ];
+    ebox = [
+      "ecss"
+      "ekp"
+    ];
     etaf = [
       "ebox"
       "ecss"

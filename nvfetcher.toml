@@ -372,9 +372,8 @@ fetch.git = "https://gitlab.com/technomancy/jeejah"
 
 #### emacs packages
 [emureader]
-src.webpage = "https://codeberg.org/api/v1/repos/MonadicSheep/emureader/branches/master"
-src.regex = '"id"\s*:\s*"([0-9a-f]{40})"'
-fetch.tarball = "https://codeberg.org/MonadicSheep/emureader/archive/$ver.tar.gz"
+src.github_tag = "emacsmirror/emureader"
+fetch.github = "emacsmirror/emureader"
 
 [emt]
 src.github = "LuciusChen/emt"

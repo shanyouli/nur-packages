@@ -11,4 +11,5 @@
 ## 2026-12-28
 
 - 修复 `egfx-browser` 的 Linux WebKitGTK 4.1 运行时查找：声明运行时依赖，并为原生 ELF 组件写入 store 路径 `RUNPATH`。
-- `emureader` 通过 Codeberg 分支 API 获取 commit hash，并改用对应源码归档下载，避免 `nix-prefetch-git` 的 Git fetch。
+- `emureader` 改用 GitHub 镜像 `emacsmirror/emureader` 的标签和源码，避免将提交哈希作为 Emacs 包版本号。
+- 为 `etaf` 的 `ebox` 子包补充 `ekp` 依赖，修复原生编译时找不到 `ekp` 的问题。
