@@ -7,6 +7,8 @@
   source,
   sources,
   egfx,
+  webkitgtk_4_1,
+  patchelf,
   egaf,
 }:
 
@@ -17,7 +19,11 @@ melpaBuild rec {
     egfx
     egaf
   ];
-  nativeBuildInputs = [ gnumake ];
+  nativeBuildInputs = [
+    gnumake
+    patchelf
+  ];
+  buildInputs = lib.optionals stdenv.hostPlatform.isLinux [ webkitgtk_4_1 ];
   files = ''
     (:defaults
       ("bin" "bin/*"))
@@ -36,6 +42,15 @@ melpaBuild rec {
       cp -R server "$pkgdir/"
     done
   '';
+  postFixup = lib.optionalString stdenv.hostPlatform.isLinux ''
+    for f in \
+      $out/share/emacs/site-lisp/elpa/egfx-browser-*/native/egfx-browser-webview${stdenv.hostPlatform.extensions.sharedLibrary} \
+      $out/share/emacs/site-lisp/elpa/egfx-browser-*/bin/egfx-browser-host; do
+      [ -f "$f" ] || continue
+      patchelf --add-rpath "${lib.makeLibraryPath [ webkitgtk_4_1 ]}" "$f"
+    done
+  '';
+
   meta = {
     homepage = "https://github.com/emacs-gfx/egfx-browser";
     description = "Native OS WebView browser embedded inside GNU Emacs";
