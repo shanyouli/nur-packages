@@ -20,7 +20,7 @@ melpaBuild {
   postInstall = ''
     dir="$out/share/emacs/site-lisp/elpa/etaf-manual-${source.version}"
     cp -R book "$dir/book"
-    emacs --batch -Q -L "$dir" -L "$dir/lisp" -l etaf-manual \
+    emacs --batch -Q -f package-activate-all -L "$dir" -L "$dir/lisp" -l etaf-manual \
       --eval '(dolist (lang (list "en" "zh-CN"))
                 (unless (plist-get (etaf-manual-book lang) :chapters)
                   (error "Empty ETAF manual: %s" lang)))'
