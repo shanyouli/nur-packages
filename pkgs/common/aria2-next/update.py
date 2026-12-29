@@ -18,6 +18,9 @@ def main():
         RELEASE_URL,
         headers={"Accept": "application/vnd.github+json", "User-Agent": "nur-packages"},
     )
+    token = os.getenv("GITHUB_TOKEN", "").strip()
+    if token:
+        request.add_unredirected_header("Authorization", f"Bearer {token}")
     with urllib.request.urlopen(request, timeout=30) as response:
         release = json.load(response)
 
