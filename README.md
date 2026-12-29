@@ -4,7 +4,7 @@
 
 [![Cachix Cache](https://img.shields.io/badge/cachix-shanyouli-blue.svg)](https://shanyouli.cachix.org)
 
-- LAST_MODIFY: 2026-12-26 06:42:26 UTC
+- LAST_MODIFY: 2026-12-29 05:01:25 UTC
 
 
 ## How to use
@@ -61,30 +61,32 @@
 
 ## packages
 
-Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, total: **87** packages.
+Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, total: **89** packages.
 
 ### common
 
 <details>
-<summary>Default support for <b>aarch64-linux</b>, <b>aarch64-darwin</b> and <b>x86_64-linux</b>. , Total: <b>52</b> packages </summary>
+<summary>Default support for <b>aarch64-linux</b>, <b>aarch64-darwin</b> and <b>x86_64-linux</b>. , Total: <b>54</b> packages </summary>
 
 |name|broken system|version|description|
 |:---|:---|:---|:---|
 |[**aria2-next**](https://github.com/AnInsomniacy/aria2-next)||3.1.5|A download engine with aria2's command line and JSON-RPC, rebuilt on mature libraries|
 |[**aubeshim**](https://github.com/mwolson/aubeshim)||1.9.0|Replace all {bun, npm, pnpm, yarn} with aube|
 |[**bash-env-json**](https://github.com/tesujimath/bash-env-json)||0.11.0| export of Bash environment as JSON|
-|[**cc-switch**](https://github.com/saladday/cc-switch-cli)||5.13.0|CLI manager for Claude Code, Codex, Gemini, OpenCode, and OpenClaw|
+|[**cc-switch**](https://github.com/saladday/cc-switch-cli)||5.13.1|CLI manager for Claude Code, Codex, Gemini, OpenCode, and OpenClaw|
 |[**clash2singbox**](https://github.com/xmdhs/clash2singbox)||0.2.0|将 clash.meta 格式的配置文件或链接转换为 sing-box 格式|
 |[**deeplx**](https://github.com/OwO-Network/DeepLX)||1.3.2|DeepL Free API (No TOKEN required|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.1|Extensible, customizable GNU text editor|
 |[**emacs**](https://www.gnu.org/software/emacs/)||20261204.0|Extensible, customizable GNU text editor|
-|[**egaf**](https://github.com/emacs-gfx/egaf)||9.9.20261222|Emacs Graphical Application Framework over EGFX|
-|[**egfx**](https://github.com/emacs-gfx/egfx)||9.9.20261224|Hardware-accelerated canvas and native container host for Emacs|
-|[**egfx-browser**](https://github.com/emacs-gfx/egfx-browser)||9.9.20261224|Native OS WebView browser embedded inside GNU Emacs|
+|[**egaf**](https://github.com/emacs-gfx/egaf)||9.9.20261229|Emacs Graphical Application Framework over EGFX|
+|[**egfx**](https://github.com/emacs-gfx/egfx)||9.9.20261229|Hardware-accelerated canvas and native container host for Emacs|
+|[**egfx-browser**](https://github.com/emacs-gfx/egfx-browser)||9.9.20261229|Native OS WebView browser embedded inside GNU Emacs|
 |[**elog**](https://github.com/Kinneyzhang/elog)||9.9.20251217|A powerful logging system for Emacs Lisp inspired by Log4j, Winston and loguru|
-|[**emureader**](https://codeberg.org/MonadicSheep/emureader)||9.9.20261217|An all-in-one document reader for all formats in Emacs, backed by MuPDF|
 |[**emt**](https://github.com/LuciusChen/emt)||0.12.3|Han word boundaries for Emacs via jieba-rs|
+|[**emureader**](https://codeberg.org/MonadicSheep/emureader)||0.4.1|An all-in-one document reader for all formats in Emacs, backed by MuPDF|
 |[**emacs-packages-etaf**](https://github.com/emacs-taf/etaf)|||ETAF framework and bundled packages|
+|[**etaf-manual**](https://github.com/emacs-taf/etaf-manual)||9.9.20261229|Bilingual reference manual for the Emacs Text Application Framework|
+|[**etaf-translate**](https://github.com/emacs-taf/etaf-translate)||9.9.20261226|Inline and side-by-side translation for ETAF views|
 |[**herdrel**](https://github.com/ChyuWei/herdrel)||0.2.2|Emacs frontend for persistent Herdr Core terminals and AI agents|
 |[**rexel**](https://github.com/dakra/rexel)||0.8.0|Rex multiplexer client for Emacs, built on Ghostel|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.2-rc1|Extensible, customizable GNU text editor|
@@ -92,7 +94,7 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**fav**](https://github.com/kingwingfly/fav)||1.4.0|Back up your favorite bilibili resources with CLI|
 |[**fisher**](https://github.com/jorgebucaran/fisher)||5.0.0|A plugin manager for Fish|
 |[**flexfox**](https://github.com/yuuqilin/FlexFox)||7.1.3|Firefox Chrome css|
-|[**jcode**](https://github.com/1jehuang/jcode)||1.11.7|Coding Agent Harness|
+|[**jcode**](https://github.com/1jehuang/jcode)||1.12.0|Coding Agent Harness|
 |[**antifennel**](https://git.sr.ht/~technomancy/antifennel)||20260926|Turn Lua code into Fennel code|
 |[**jeejah**](https://gitlab.com/technomancy/jeejah)||0.3.2-1|An nREPL server|
 |[**manix**](https://github.com/kaii-zen/manix/tree/master)||20210728|A fast CLI documentation searcher for Nix|
@@ -120,7 +122,7 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**singboxp**](https://sing-box.sagernet.org)||20260112|The universal proxy platform|
 |[**tmux-fastcopy**](https://github.com/abhinav/tmux-fastcopy/tree/main)||0.15.0|easymotion-style text copying for tmux.|
 |[**userChromeJS**](https://github.com/benzBrake/userChrome.js-Loader)||20261207|Firefox scripts |
-|[**weavon**](https://weavon.org/)||0.3.2|Fast Rust drop-in replacement for Pandoc with embedded PDF and Lua filters|
+|[**weavon**](https://weavon.org/)||0.3.3|Fast Rust drop-in replacement for Pandoc with embedded PDF and Lua filters|
 |[**zpmod**](https://github.com/z-shell/zpmod)||2.0.6|Zsh module transparently and automatically compiles sourced scripts|
 </details>
 
@@ -164,12 +166,12 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**privacy-pass**](https://github.com/cloudflare/pp-browser-extension)||4.0.2|Client for Privacy Pass protocol providing unlinkable cryptographic tokens|
 |[**raindropio**](https://app.raindrop.io/)||6.8.11|All-in-one bookmark manager|
 |[**sidebery**](https://github.com/mbnuqw/sidebery)||5.7.0|Firefox extension for managing tabs and bookmarks in sidebar|
-|[**styl-us**](https://add0n.com/stylus.html)||2.4.20|Stylus - Userstyles Manager|
+|[**styl-us**](https://add0n.com/stylus.html)||2.4.21|Stylus - Userstyles Manager|
 |[**surfingkeys_ff**](https://github.com/brookhong/Surfingkeys)||1.19.5|Map your keys for web surfing, expand your browser with javascript and keyboard. |
 |[**ublock-origin**](https://github.com/gorhill/uBlock)||1.78.2|uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean. |
 |[**user-agent-string-switcher**](https://add0n.com/useragent-switcher.html)||0.7.3|User-Agent Switcher and Manager|
 |[**violentmonkey**](https://violentmonkey.github.io)||2.50.0|An open source userscript manager.|
-|[**zeroomega**](https://github.com/zero-peak/ZeroOmega)||3.5.2| Manage and switch between multiple proxies quickly & easily.|
+|[**zeroomega**](https://github.com/zero-peak/ZeroOmega)||3.6.0| Manage and switch between multiple proxies quickly & easily.|
 </details>
 
 ### python3-apps
@@ -181,7 +183,7 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |:---|:---|:---|:---|
 |[**alive-progress**](None)||3.3.0|None|
 |[**musicdl**](https://github.com/CharlesPikachu/musicdl)||20261120|A lightweight music downloader written in pure python.|
-|[**pyfreeproxy**](https://github.com/CharlesPikachu/freeproxy)||20261225|FreeProxy: Collecting free proxies from internet|
+|[**pyfreeproxy**](https://github.com/CharlesPikachu/freeproxy)||20261228|FreeProxy: Collecting free proxies from internet|
 |[**sd**](None)||20261208|My system command line|
 |[**websocket-bridge-python**](None)||0.0.2|None|
 </details>
