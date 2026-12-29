@@ -42,9 +42,9 @@
     "pname": "violentmonkey"
   },
   "styl-us": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5439920/styl_us-2.4.20.xpi",
-    "version": "2.4.20",
-    "sha256": "0bv3xw63vcs77z8ghqfpsj237c4239z05smvig6l1raw8zg8xn0w",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5485084/styl_us-2.4.21.xpi",
+    "version": "2.4.21",
+    "sha256": "1m6xmbaakgwvp82h3vpdgxgv59iy3bp6bhggfabyyim42xm0jn1l",
     "pname": "styl-us"
   },
   "privacy-pass": {
@@ -78,9 +78,9 @@
     "pname": "chrome-mask"
   },
   "zeroomega": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5017630/zeroomega-3.5.2.xpi",
-    "version": "3.5.2",
-    "sha256": "1vq15q2v8zx87dg8bn7plkcs1q1xkg1h7wdalqmm7syadfvrhl56",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5471406/zeroomega-3.6.0.xpi",
+    "version": "3.6.0",
+    "sha256": "0h7jjyqy59g86sxlmw6hdp07m25c7j2w74d43jslfv5s4crygg2j",
     "pname": "zeroomega"
   },
   "easy-image-blocker": {
