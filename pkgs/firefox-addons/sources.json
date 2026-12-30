@@ -60,9 +60,9 @@
     "pname": "ublock-origin"
   },
   "immersive-translate": {
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5407171/immersive_translate-1.36.5.xpi",
-    "version": "1.36.5",
-    "sha256": "0hfs0dwdm2pyi8bpbbmc8a4djl52753j9x2v1kddicc0c9a7hf4l",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5467360/immersive_translate-1.36.7.xpi",
+    "version": "1.36.7",
+    "sha256": "0ij7d9lh7hvg3wjzgkg9mc9z138cymwpkc7a0n8fnqgzh8pmspfj",
     "pname": "immersive-translate"
   },
   "darkreader": {
