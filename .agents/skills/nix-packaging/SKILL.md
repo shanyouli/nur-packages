@@ -30,7 +30,7 @@ nix/pkgs.nix 的 callPkg' 按包文件名取同名源，注入参数：
 - 包文件是一个**函数**，形参即依赖：`{ lib, rustPlatform, source, ... }: ...`。
   只声明实际用到的形参，装配层按 `functionArgs` 自动求交集注入。
 - 包目录下若有 `sources.json`（配合 `update.py`），则优先于 nvfetcher 源
-  （见 `pkgs/common/rime-wanxiang/`、`pkgs/darwin/firefox/`）。仅特殊场景使用。
+  （见 `pkgs/darwin/firefox/`、`pkgs/firefox-addons/`）。仅特殊场景使用。
 - `source` 经 `nix/lib/utils.nix` 的 `nurSources` 统一处理：移除版本号前缀中的 `v`；当源同时包含 40 位 commit hash 和 `date` 时，将可用版本归一化为 `9.9.<date>`，并保留原始 commit 版本到 `rawVersion`。包表达式通常直接使用 `inherit (source) pname version src;`，不再重复判断 `date`/`version`。
 ### 分类目录与 flake 输出名
 
@@ -146,8 +146,10 @@ buildInputs = [ openssl ] ++ lib.optionals stdenv.hostPlatform.isDarwin [ apple-
 2. 验证：本地 `nix build .#<输出名>`，或 CI（编辑 dev.yaml：`dev: true` +
    `apps` 写输出名，推 dev 分支；格式见 §3 步骤 5）。
    vendorHash/cargoHash 变化按报错替换；CI 的 `devci`/`ci` 命令会自动替换 hash。
-3. 带 `sources.json` + `update.py` 的包（rime-wanxiang、firefox-addons、darwin/firefox）
+3. 带 `sources.json` + `update.py` 的包（firefox-addons、darwin/firefox、aria2-next）
    用 `nix run .#updatePy` 更新，或 CI 代跑（dev.yaml 置 `upPy: true`）。
+   新增/修改 `update.py` 时必须支持自动 commit（读 `argv[1]`，为真时 `git add`+`git commit`），
+   详见 `references/nvfetcher.md`。
 4. CI 自动 hash 替换逻辑在 `nix/commands.nix` 的 `ci`/`devci` 命令，本地复现：`nix run .#devci`。
 
 ## 7. 失败处理

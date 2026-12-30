@@ -128,12 +128,40 @@ devpkgs.yml 会用 `GITHUB_TOKEN` 作为 key 执行 nvfetcher 并回推变更。
 nvfetcher 抓不了的源（如需要 API key、多变体选择），在包目录放 `sources.json`：
 
 ```
-pkgs/common/rime-wanxiang/
+pkgs/firefox-addons/
 ├── default.nix     # builtins.fromJSON (builtins.readFile ./sources.json)
-├── sources.json    # { "base": { version, url, sha256 }, "fuzu": {...} }
-└── update.py       # nix run .#updatePy 批量刷新
+├── sources.json    # { "<addon>": { version, url, sha256 } }
+└── update.py       # nix run .#updatePy 批量刷新，自动 commit
 ```
 
 `nix/pkgs.nix` 的 `sourceFn` 优先读包目录下的 `sources.json`（按包文件名取键），
-没有才回落 nvfetcher 源。适用：`pkgs/common/rime-wanxiang/`、`pkgs/darwin/firefox/`、
-`pkgs/firefox-addons/`（该目录的 sources.json 由 update.py 维护）。
+没有才回落 nvfetcher 源。适用：`pkgs/darwin/firefox/`、`pkgs/firefox-addons/`。
+
+### update.py 必须支持自动 commit
+
+`nix run .#updatePy` 会以 `python3 <update.py> 1` 调用（固定传 `argv[1]="1"`），
+因此每个 `update.py` 都必须像现有脚本（`firefox-addons`、`darwin/firefox`、`aria2-next`）
+一样**在写入产物后自动 `git add` + `git commit`**，否则 CI 只会推 HEAD、
+产物改动会被静默丢弃，且 flakebot 与 master 无差异时创建 PR 会报
+`GraphQL: No commits between master and flakebot`。约定：
+
+- `IS_COMMIT = sys.argv[1] if len(sys.argv) > 1 else None`：CI 传 `1` 时提交；本地手动执行不带参数则只写文件。
+- 产物内容**无变化时不重写文件、不提交**（避免空 commit 与无谓 diff）。
+- 提交信息用仓库 emoji 风格：`chore(🤖): 更新 <name> <old> -> <new>`。
+
+```python
+import subprocess
+import sys
+
+IS_COMMIT = sys.argv[1] if len(sys.argv) > 1 else None
+
+def commit_source(old, new):
+    subprocess.run(["git", "add", "./sources.json"], check=False)
+    msg = f"chore(🤖): 更新 <name> {old} -> {new}" if old else f"chore(🤖): 新增 <name> {new}"
+    subprocess.run(["git", "commit", "-m", msg], check=False)
+
+# main() 里：仅当渲染结果与现有文件字节不同才写入，写入后
+# if IS_COMMIT: commit_source(old_version, new_version)
+```
+
+可参考 `pkgs/common/aria2-next/update.py` 的完整实现。

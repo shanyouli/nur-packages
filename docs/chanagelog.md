@@ -2,6 +2,9 @@
 
 ## 2026-12-29
 
+- `aria2-next` 的 `update.py` 改为内容无变化时不重写 `release.json`，并在 CI 调用时自动提交变更；修复此前更新后无 commit 导致 `update.yml` 创建 PR 时报 `No commits between master and flakebot` 的问题。
+- `update.yml` 新增变更检查步骤：本次更新无任何实际变更时跳过推送、PR 与下游 `build.yml` 触发；若发现未提交的脏工作区仅告警提醒（不盲加文件，避免误提交 `secrets.toml` 等含 token 的文件）。
+- 更新 `nix-packaging` skill：在 `references/nvfetcher.md` 强调用 `update.py` 更新 src 时必须支持自动 commit（读 `argv[1]`，无变化时不提交），并修正已不存在的 `rime-wanxiang` 示例为实际的 `firefox-addons` / `darwin/firefox`。
 - `aria2-next` 更新脚本在设置 `GITHUB_TOKEN` 时使用认证请求查询 GitHub 最新版本，降低匿名请求触发限流的风险；未设置时仍可匿名查询。
 - 修复 `etaf-manual` 安装检查找不到 `etaf` 的问题：在加载手册前激活构建环境中的 Emacs 包，保留中英文正文检查。
 - 新增独立选装的 `etaf-manual` 和 `etaf-translate`，分别跟踪上游源码，仅依赖所需的核心子包。手册随包安装英文和简体中文正文，并在安装后检查两种语言的章节。

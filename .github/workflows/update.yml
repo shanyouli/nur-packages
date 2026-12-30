@@ -222,7 +222,30 @@ jobs:
       - name: Update src by python script
         if: needs.pre-work.outputs.runUpdatePy == 'true'
         run: nix run .#updatePy
+      # 本次更新可能什么都没改（所有源已是最新），此时 flakebot 与 master
+      # 完全一致：继续推送会产生无意义的 force push，继续建 PR 会被 GitHub
+      # 拒绝（GraphQL: No commits between master and flakebot）。
+      # 因此先判断是否有实际变更，后续推送/PR/dispatch 全部据此门控。
+      - name: Check for changes
+        id: changes
+        run: |
+          # 所有产物生成器都会自行提交（nvfetcher --commit-changes、各 update.py、
+          # nix flake update --commit-lock-file）。若此处仍有未提交改动，说明某脚本
+          # 漏了提交或留下了脏文件（如 secrets.toml）；绝不 git add -A 盲加，否则
+          # 可能把含 token 的文件一起提交。这里只告警提醒，不阻断流程。
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::warning::工作区存在未提交改动，可能有更新脚本未提交产物或出现脏文件："
+            git status --porcelain
+          fi
+          if git diff --quiet master..HEAD; then
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+            echo "本次更新无任何变更，跳过推送与 PR。"
+          else
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+            git --no-pager diff --stat master..HEAD
+          fi
       - name: Push changes
+        if: steps.changes.outputs.has_changes == 'true'
         env:
           # 同上：PAT 触发的 flakebot PR synchronize 运行免审批（见文件头说明）。
           GITHUB_TOKEN: ${{ secrets.AUTOMERGE_TOKEN }}
@@ -236,6 +259,7 @@ jobs:
       # 同一脚本额外产出一行变更摘要（PR_RUN_NAME_FILE），供下面 dispatch 给
       # build.yml，让它的 run-name 显示本次实际更新的内容。
       - name: Generate PR body
+        if: steps.changes.outputs.has_changes == 'true'
         env:
           PR_BODY_FILE: ${{ runner.temp }}/pr-body.md
           PR_RUN_NAME_FILE: ${{ runner.temp }}/pr-run-name.txt
@@ -248,6 +272,7 @@ jobs:
           RUN_UPDATEPY: ${{ needs.pre-work.outputs.runUpdatePy }}
         run: python3 tools/pr_body.py
       - name: Create or update pull request
+        if: steps.changes.outputs.has_changes == 'true'
         env:
           # 必须用 PAT（可信身份）创建/编辑 PR：GITHUB_TOKEN（github-actions[bot]）
           # 创建的 PR 自 2026-06 起触发 pull_request 工作流需人工审批，无人审批即
@@ -283,6 +308,7 @@ jobs:
       # token 用 GITHUB_TOKEN 即可：repository_dispatch 是 GITHUB_TOKEN 触发其它
       # 工作流的官方豁免事件（需要 PAT 避开审批门禁的只有 PR/推送类事件）。
       - name: Trigger build workflow
+        if: steps.changes.outputs.has_changes == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_TITLE: ${{ needs.pre-work.outputs.prTitle }}
