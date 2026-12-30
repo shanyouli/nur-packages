@@ -13,7 +13,7 @@ melpaBuild {
     etaf.packages.etaf-ui
   ];
   files = ''
-    ("etaf-pi.el" ("lisp" "lisp/*.el"))
+    ("etaf-pi.el" "lisp/*.el")
   '';
 
   meta = {

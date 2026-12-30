@@ -60,13 +60,13 @@ export def run-build [
 # pkgs/**/*.nix. Exits with 1 when the log contains no hash (non-hash error).
 export def fix-hashes [logfile: string, exit_code: int] {
   print $"nix-fast-build failed with exit code ($exit_code), Will check HASH"
-  let SPECIFIED_HASH = (grep "specified:" $logfile | lines | each {|line| $line | split row ":" | get 1 | str trim})
+  let SPECIFIED_HASH = (grep "specified:" $logfile | lines | each {|line| $line | ansi strip | split row ":" | get 1 | str trim})
   if ($SPECIFIED_HASH | is-empty) {
     print $"Please check the script for problems, non-hash errors"
     # rm -rf $logfile
     exit 1
   }
-  let GOT_HASH = (grep "got:" $logfile | lines | each {|line| $line | split row ":" | get 1 | str trim})
+  let GOT_HASH = (grep "got:" $logfile | lines | each {|line| $line | ansi strip | split row ":" | get 1 | str trim})
   for i in 0..(($SPECIFIED_HASH | length) - 1) {
     let old_hash = $SPECIFIED_HASH | get $i
     let new_hash = $GOT_HASH | get $i

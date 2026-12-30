@@ -6,7 +6,7 @@
 }:
 buildGoModule rec {
   inherit (source) pname src;
-  vendorHash = "sha256-bnJorQQfJlr6ipT0WQ9/Jwfi5VaYOqDwXdlnEPFKpQo=";
+  vendorHash = "sha256-am3NYiBNU2GQESD7h2lCFy9NbBTVUtt9zASFlx5/re8=";
   version =
     if (builtins.hasAttr "date" source) then source.date else lib.removePrefix "v" source.version;
 

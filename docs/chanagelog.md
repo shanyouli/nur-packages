@@ -2,6 +2,9 @@
 
 ## 2026-12-30
 
+- 修复 CI 自动哈希修复在解析带 ANSI 颜色码的 `nix-fast-build` 日志时，颜色码被带入哈希导致 `nix hash convert` 报 `unknown hash algorithm 'sha256'`、无法自动替换哈希的问题。
+- 更新 `deeplx` 的 `vendorHash` 以匹配上游 `v1.3.3` 的 Go 模块依赖。
+- 修复 `etaf-pi` 字节编译时找不到 `etaf-pi-rpc` 的问题：将 `lisp/*.el` 平铺安装到包根目录。
 - 新增 `egaf-monitor`：基于 `egaf`/`egfx` 的跨主机原生 GPU 活动监视器与停靠侧栏，源跟踪 `emacs-gfx/egaf-monitor` 分支最新提交。
 - 新增 7 个 `etaf` 应用包：`etaf-bili`、`etaf-youtube`、`etaf-md`、`etaf-video-player`、`etaf-org`、`etaf-reader`、`etaf-pi`，均依赖 `etaf` 聚合包内的核心子包；`etaf-bili`/`etaf-youtube` 随包安装 Node.js 后端，`etaf-reader` 随包安装 Python 电子书解析后端。
 
