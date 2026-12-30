@@ -1,5 +1,10 @@
 # 变更记录
 
+## 2026-12-30
+
+- 新增 `egaf-monitor`：基于 `egaf`/`egfx` 的跨主机原生 GPU 活动监视器与停靠侧栏，源跟踪 `emacs-gfx/egaf-monitor` 分支最新提交。
+- 新增 7 个 `etaf` 应用包：`etaf-bili`、`etaf-youtube`、`etaf-md`、`etaf-video-player`、`etaf-org`、`etaf-reader`、`etaf-pi`，均依赖 `etaf` 聚合包内的核心子包；`etaf-bili`/`etaf-youtube` 随包安装 Node.js 后端，`etaf-reader` 随包安装 Python 电子书解析后端。
+
 ## 2026-12-29
 
 - `aria2-next` 的 `update.py` 改为内容无变化时不重写 `release.json`，并在 CI 调用时自动提交变更；修复此前更新后无 commit 导致 `update.yml` 创建 PR 时报 `No commits between master and flakebot` 的问题。

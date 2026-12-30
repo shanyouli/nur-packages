@@ -400,6 +400,41 @@ src.git = "https://github.com/emacs-taf/etaf-translate"
 git.date_format = "%Y%m%d"
 fetch.github = "emacs-taf/etaf-translate"
 
+[etaf-bili]
+src.git = "https://github.com/emacs-taf/etaf-bili"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-taf/etaf-bili"
+
+[etaf-youtube]
+src.git = "https://github.com/emacs-taf/etaf-youtube"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-taf/etaf-youtube"
+
+[etaf-md]
+src.git = "https://github.com/emacs-taf/etaf-md"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-taf/etaf-md"
+
+[etaf-video-player]
+src.git = "https://github.com/emacs-taf/etaf-video-player"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-taf/etaf-video-player"
+
+[etaf-org]
+src.git = "https://github.com/emacs-taf/etaf-org"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-taf/etaf-org"
+
+[etaf-reader]
+src.git = "https://github.com/emacs-taf/etaf-reader"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-taf/etaf-reader"
+
+[etaf-pi]
+src.git = "https://github.com/emacs-taf/etaf-pi"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-taf/etaf-pi"
+
 [rexel]
 src.github_tag = "dakra/rexel"
 fetch.github = "dakra/rexel"
@@ -420,6 +455,11 @@ fetch.github = "emacs-gfx/egaf"
 src.git = "https://github.com/emacs-gfx/egfx-browser"
 git.date_format = "%Y%m%d"
 fetch.github = "emacs-gfx/egfx-browser"
+
+[egaf-monitor]
+src.git = "https://github.com/emacs-gfx/egaf-monitor"
+git.date_format = "%Y%m%d"
+fetch.github = "emacs-gfx/egaf-monitor"
 
 
 [herdrel]
