@@ -52,7 +52,7 @@ let
     };
     "mathjax-full-3.2.2.tgz" = fetchurl {
       url = "https://registry.npmjs.org/mathjax-full/-/mathjax-full-3.2.2.tgz";
-      hash = "sha256-2PCA0uS9+3UoSqw01e/xVQAuykd3I4bTkvexRT5lP4c=";
+      hash = "sha256-2PCA0uS9+3UoSqw01e/xVQAuykd5ix1OS94xRT5lP4c=";
     };
     "mhchemparser-4.2.1.tgz" = fetchurl {
       url = "https://registry.npmjs.org/mhchemparser/-/mhchemparser-4.2.1.tgz";
