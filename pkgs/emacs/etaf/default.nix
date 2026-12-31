@@ -1,15 +1,15 @@
 {
   emacs,
+  fetchurl,
   gnumake,
   lib,
   melpaBuild,
+  python3,
   runCommand,
   source,
   stdenv,
 }:
 let
-  packageNames = builtins.attrNames packageDependencies;
-  hasPortableNativeBuild = stdenv.hostPlatform.isLinux || stdenv.hostPlatform.isDarwin;
   packageDependencies = {
     ecss = [ ];
     ekp = [ ];
@@ -37,35 +37,33 @@ let
       "ebox"
     ];
   };
-  buildPackage =
-    packages: name:
-    melpaBuild (
-      {
-        pname = name;
-        ename = name;
-        inherit (source) version src;
-        sourceRoot = "source/packages/${name}";
-        packageRequires = map (dependency: packages.${dependency}) packageDependencies.${name};
-        files = ''
-          (:defaults
-            ("lisp" "lisp/*.el")
-            ("dictionaries" "dictionaries/*")
-            ("native" "native/*"))
-        '';
-      }
-      // lib.optionalAttrs (name == "ekp" && hasPortableNativeBuild) {
-        nativeBuildInputs = [ gnumake ];
-        postBuild = ''
-          make -C native PROFILE=portable CC="$CC" EMACS_INCLUDE="${emacs}/include"
-        '';
-        postInstall = ''
-          for pkgdir in $out/share/emacs/site-lisp/elpa/ekp-*/; do
-            install -Dm444 native/ekp${stdenv.hostPlatform.extensions.sharedLibrary} "$pkgdir/native/ekp${stdenv.hostPlatform.extensions.sharedLibrary}"
-          done
-        '';
-      }
-    );
-  packageBuilds = lib.fix (packages: lib.genAttrs packageNames (buildPackage packages));
+  packageNames = builtins.attrNames packageDependencies;
+  commonArgs = {
+    inherit
+      emacs
+      fetchurl
+      gnumake
+      lib
+      melpaBuild
+      python3
+      runCommand
+      source
+      stdenv
+      ;
+  };
+  packageBuilds = lib.fix (
+    packages:
+    lib.genAttrs packageNames (
+      name:
+      let
+        package = import (./. + "/${name}.nix");
+        args = commonArgs // {
+          packageRequires = map (dependency: packages.${dependency}) packageDependencies.${name};
+        };
+      in
+      package (builtins.intersectAttrs (builtins.functionArgs package) args)
+    )
+  );
   packageOutputPaths = lib.concatStringsSep " " (
     map (name: toString packageBuilds.${name}) packageNames
   );
@@ -80,6 +78,7 @@ runCommand "etaf-packages-${source.version}"
       maintainers = [ ];
       pname = "etaf";
       inherit (source) version;
+      platforms = lib.platforms.unix;
     };
   }
   ''

@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+- 修正 `tests/dev.yaml` 中 `emacs-packages-egfx-browser` 的拼写，并加入 `emacs-packages-etaf` 聚合目标以便 CI 验证全部子包。
+
+- 将 ETAF 聚合包整理为 `pkgs/emacs/etaf/` 目录，拆分为 `default.nix` 和各子包表达式；除 `ekp` 外，`etaf-doc` 与 `etaf-media` 也由 Nix 构建原生模块，`ebox`/`etaf-gamekit` 随包携带各自 native 资源。
+- `etaf-doc` 原生模块改为基于固定 vendor 输入和 Nix 提供的 esbuild 构建，不再使用上游预编译二进制；构建输入通过固定哈希获取，构建阶段不联网。
 - 修复 CI 自动哈希修复在解析带 ANSI 颜色码的 `nix-fast-build` 日志时，颜色码被带入哈希导致 `nix hash convert` 报 `unknown hash algorithm 'sha256'`、无法自动替换哈希的问题。
 - 更新 `deeplx` 的 `vendorHash` 以匹配上游 `v1.3.3` 的 Go 模块依赖。
 - 修复 `etaf-pi` 字节编译时找不到 `etaf-pi-rpc` 的问题：将 `lisp/*.el` 平铺安装到包根目录。
