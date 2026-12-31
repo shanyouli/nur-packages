@@ -4,7 +4,7 @@
 
 [![Cachix Cache](https://img.shields.io/badge/cachix-shanyouli-blue.svg)](https://shanyouli.cachix.org)
 
-- LAST_MODIFY: 2026-12-30 05:26:44 UTC
+- LAST_MODIFY: 2026-12-31 03:18:45 UTC
 
 
 ## How to use
@@ -61,12 +61,12 @@
 
 ## packages
 
-Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, total: **89** packages.
+Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, total: **97** packages.
 
 ### common
 
 <details>
-<summary>Default support for <b>aarch64-linux</b>, <b>aarch64-darwin</b> and <b>x86_64-linux</b>. , Total: <b>54</b> packages </summary>
+<summary>Default support for <b>aarch64-linux</b>, <b>aarch64-darwin</b> and <b>x86_64-linux</b>. , Total: <b>62</b> packages </summary>
 
 |name|broken system|version|description|
 |:---|:---|:---|:---|
@@ -75,19 +75,27 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**bash-env-json**](https://github.com/tesujimath/bash-env-json)||0.11.0| export of Bash environment as JSON|
 |[**cc-switch**](https://github.com/saladday/cc-switch-cli)||5.13.1|CLI manager for Claude Code, Codex, Gemini, OpenCode, and OpenClaw|
 |[**clash2singbox**](https://github.com/xmdhs/clash2singbox)||0.2.0|将 clash.meta 格式的配置文件或链接转换为 sing-box 格式|
-|[**deeplx**](https://github.com/OwO-Network/DeepLX)||1.3.2|DeepL Free API (No TOKEN required|
+|[**deeplx**](https://github.com/OwO-Network/DeepLX)||1.3.3|DeepL Free API (No TOKEN required|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.1|Extensible, customizable GNU text editor|
 |[**emacs**](https://www.gnu.org/software/emacs/)||20261204.0|Extensible, customizable GNU text editor|
-|[**egaf**](https://github.com/emacs-gfx/egaf)||9.9.20261229|Emacs Graphical Application Framework over EGFX|
-|[**egfx**](https://github.com/emacs-gfx/egfx)||9.9.20261229|Hardware-accelerated canvas and native container host for Emacs|
-|[**egfx-browser**](https://github.com/emacs-gfx/egfx-browser)||9.9.20261229|Native OS WebView browser embedded inside GNU Emacs|
+|[**egaf**](https://github.com/emacs-gfx/egaf)||9.9.20261230|Emacs Graphical Application Framework over EGFX|
+|[**egaf-monitor**](https://github.com/emacs-gfx/egaf-monitor)||9.9.20261230|Cross-host native GPU Activity Monitor and docked sidebar for GNU Emacs built on EGAF|
+|[**egfx**](https://github.com/emacs-gfx/egfx)||9.9.20261230|Hardware-accelerated canvas and native container host for Emacs|
+|[**egfx-browser**](https://github.com/emacs-gfx/egfx-browser)||9.9.20261230|Native OS WebView browser embedded inside GNU Emacs|
 |[**elog**](https://github.com/Kinneyzhang/elog)||9.9.20251217|A powerful logging system for Emacs Lisp inspired by Log4j, Winston and loguru|
 |[**emt**](https://github.com/LuciusChen/emt)||0.12.3|Han word boundaries for Emacs via jieba-rs|
 |[**emureader**](https://codeberg.org/MonadicSheep/emureader)||0.4.1|An all-in-one document reader for all formats in Emacs, backed by MuPDF|
 |[**emacs-packages-etaf**](https://github.com/emacs-taf/etaf)|||ETAF framework and bundled packages|
-|[**etaf-manual**](https://github.com/emacs-taf/etaf-manual)||9.9.20261229|Bilingual reference manual for the Emacs Text Application Framework|
+|[**etaf-bili**](https://github.com/emacs-taf/etaf-bili)||9.9.20261226|Bilibili client built with ETAF|
+|[**etaf-manual**](https://github.com/emacs-taf/etaf-manual)||9.9.20261230|Bilingual reference manual for the Emacs Text Application Framework|
+|[**etaf-md**](https://github.com/emacs-taf/etaf-md)||9.9.20261229|Modern Markdown reading view and living-document renderer built on ETAF|
+|[**etaf-org**](https://github.com/emacs-taf/etaf-org)||9.9.20261227|Modern Org reading view and living-document engine built on ETAF|
+|[**etaf-pi**](https://github.com/emacs-taf/etaf-pi)||9.9.20261022|Pi agent client for Emacs with streamed conversations and tool output|
+|[**etaf-reader**](https://github.com/emacs-taf/etaf-reader)||9.9.20261228|Local ebook reader for Emacs built on ETAF|
 |[**etaf-translate**](https://github.com/emacs-taf/etaf-translate)||9.9.20261226|Inline and side-by-side translation for ETAF views|
-|[**herdrel**](https://github.com/ChyuWei/herdrel)||0.2.2|Emacs frontend for persistent Herdr Core terminals and AI agents|
+|[**etaf-video-player**](https://github.com/emacs-taf/etaf-video-player)||9.9.20261229|Local video and streams in Emacs as image frames with sound on ETAF|
+|[**etaf-youtube**](https://github.com/emacs-taf/etaf-youtube)||9.9.20261229|Native YouTube client for Emacs built on ETAF|
+|[**herdrel**](https://github.com/ChyuWei/herdrel)||0.2.3|Emacs frontend for persistent Herdr Core terminals and AI agents|
 |[**rexel**](https://github.com/dakra/rexel)||0.8.0|Rex multiplexer client for Emacs, built on Ghostel|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.2-rc1|Extensible, customizable GNU text editor|
 |[**emt-module**](https://github.com/LuciusChen/emt)||0.12.3|Rust dynamic module for the emt Emacs package|
@@ -121,7 +129,7 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**seam**](https://github.com/Borber/seam)||_cli.0.1.39|获取多直播平台的直播源|
 |[**singboxp**](https://sing-box.sagernet.org)||20260112|The universal proxy platform|
 |[**tmux-fastcopy**](https://github.com/abhinav/tmux-fastcopy/tree/main)||0.15.0|easymotion-style text copying for tmux.|
-|[**userChromeJS**](https://github.com/benzBrake/userChrome.js-Loader)||20261207|Firefox scripts |
+|[**userChromeJS**](https://github.com/benzBrake/userChrome.js-Loader)||20261229|Firefox scripts |
 |[**weavon**](https://weavon.org/)||0.3.3|Fast Rust drop-in replacement for Pandoc with embedded PDF and Lua filters|
 |[**zpmod**](https://github.com/z-shell/zpmod)||2.0.6|Zsh module transparently and automatically compiles sourced scripts|
 </details>
@@ -182,8 +190,8 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |name|broken system|version|description|
 |:---|:---|:---|:---|
 |[**alive-progress**](None)||3.3.0|None|
-|[**musicdl**](https://github.com/CharlesPikachu/musicdl)||20261120|A lightweight music downloader written in pure python.|
-|[**pyfreeproxy**](https://github.com/CharlesPikachu/freeproxy)||20261228|FreeProxy: Collecting free proxies from internet|
+|[**musicdl**](https://github.com/CharlesPikachu/musicdl)||20261230|A lightweight music downloader written in pure python.|
+|[**pyfreeproxy**](https://github.com/CharlesPikachu/freeproxy)||20261230|FreeProxy: Collecting free proxies from internet|
 |[**sd**](None)||20261208|My system command line|
 |[**websocket-bridge-python**](None)||0.0.2|None|
 </details>
