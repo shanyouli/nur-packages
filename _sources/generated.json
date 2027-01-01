@@ -228,7 +228,7 @@
     },
     "egaf": {
         "cargoLock": null,
-        "date": "20261230",
+        "date": "20270101",
         "extract": null,
         "name": "egaf",
         "passthru": null,
@@ -240,16 +240,16 @@
             "name": null,
             "owner": "emacs-gfx",
             "repo": "egaf",
-            "rev": "64f3711c816c9de3bdddc9386106ae9e00aa10d6",
-            "sha256": "sha256-MyIfXLdydb5D9JAuMyRCA3P466ya4DZzOlMPJQxVeMg=",
+            "rev": "22ed59824f74b0d9d76a63280007633004bf8214",
+            "sha256": "sha256-9UfBG/pPqyzoUpXUxXE6FNe/dlnAEVk/ozS0z2TJz1E=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "64f3711c816c9de3bdddc9386106ae9e00aa10d6"
+        "version": "22ed59824f74b0d9d76a63280007633004bf8214"
     },
     "egaf-monitor": {
         "cargoLock": null,
-        "date": "20261230",
+        "date": "20261231",
         "extract": null,
         "name": "egaf-monitor",
         "passthru": null,
@@ -261,16 +261,16 @@
             "name": null,
             "owner": "emacs-gfx",
             "repo": "egaf-monitor",
-            "rev": "71e3f54c7828f80023004a9113f95b63d2eb0290",
-            "sha256": "sha256-v7EBHAtb6BD3y2dfIaRZs0YtbmQ3hbtzic4FTJF5ICY=",
+            "rev": "1317b669cc19eb8cd7217234e4bd474115ad0bc7",
+            "sha256": "sha256-Y1jswOkGcuCUBltuJ124mr8E3Xb4L8Kf7TWzXkGgE/4=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "71e3f54c7828f80023004a9113f95b63d2eb0290"
+        "version": "1317b669cc19eb8cd7217234e4bd474115ad0bc7"
     },
     "egfx": {
         "cargoLock": null,
-        "date": "20261230",
+        "date": "20270101",
         "extract": null,
         "name": "egfx",
         "passthru": null,
@@ -282,16 +282,16 @@
             "name": null,
             "owner": "emacs-gfx",
             "repo": "egfx",
-            "rev": "1025ae1452daca45d9b9371c73d284e1e7ba6bf2",
-            "sha256": "sha256-BGWgD0l5OMZkmJ2AQkMP0FtZG4cS/hyrBopOC81z9LI=",
+            "rev": "7b360973a91f7f82e0f68df1e0760ec2a043df32",
+            "sha256": "sha256-kQEVZuooBP0hKM7axOD6PbGR67SAuB2UaRryXacrx78=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "1025ae1452daca45d9b9371c73d284e1e7ba6bf2"
+        "version": "7b360973a91f7f82e0f68df1e0760ec2a043df32"
     },
     "egfx-browser": {
         "cargoLock": null,
-        "date": "20261230",
+        "date": "20270101",
         "extract": null,
         "name": "egfx-browser",
         "passthru": null,
@@ -303,12 +303,12 @@
             "name": null,
             "owner": "emacs-gfx",
             "repo": "egfx-browser",
-            "rev": "130034584dea0fcc025a2d97479ee304bc7a44a6",
-            "sha256": "sha256-WeNYEVlo7I0l4EIuA+CHrz4kaU/CTeziJDJJe1dfvL4=",
+            "rev": "c9fb01e782a7d5857e715f57eaa13203ca4ecf3b",
+            "sha256": "sha256-O4ljGITKHwwxIygOUqtisLrEFsAH9P9QckH/zDBzfcE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "130034584dea0fcc025a2d97479ee304bc7a44a6"
+        "version": "c9fb01e782a7d5857e715f57eaa13203ca4ecf3b"
     },
     "elog": {
         "cargoLock": null,
@@ -348,7 +348,7 @@
     },
     "emacs30.role-patch": {
         "cargoLock": null,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "extract": null,
         "name": "emacs30.role-patch",
         "passthru": null,
@@ -357,13 +357,13 @@
             "name": null,
             "sha256": "sha256-H4Qj6n5uZsmsbdjjexGZctqhJk3gAXKiSnmnEO/LgTA=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/e49fe1d4a82742761a690ef539dc061002e420f9/patches/emacs-28/fix-window-role.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/1e5c689f5b862934a59f036d8b2156f913a54b89/patches/emacs-28/fix-window-role.patch"
         },
-        "version": "e49fe1d4a82742761a690ef539dc061002e420f9"
+        "version": "1e5c689f5b862934a59f036d8b2156f913a54b89"
     },
     "emacs30.round-undecorated-frame": {
         "cargoLock": null,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "extract": null,
         "name": "emacs30.round-undecorated-frame",
         "passthru": null,
@@ -372,13 +372,13 @@
             "name": null,
             "sha256": "sha256-fjnmlM6dylDbcsCb5ELBJ40ZANacJALyiXQq6ujqTD4=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/e49fe1d4a82742761a690ef539dc061002e420f9/patches/emacs-30/round-undecorated-frame.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/1e5c689f5b862934a59f036d8b2156f913a54b89/patches/emacs-30/round-undecorated-frame.patch"
         },
-        "version": "e49fe1d4a82742761a690ef539dc061002e420f9"
+        "version": "1e5c689f5b862934a59f036d8b2156f913a54b89"
     },
     "emacs30.system-appearance": {
         "cargoLock": null,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "extract": null,
         "name": "emacs30.system-appearance",
         "passthru": null,
@@ -387,13 +387,13 @@
             "name": null,
             "sha256": "sha256-nrPOgGQAJb/5brrrWJNDARY2jWNJ9OsMtO+LPVhHfbY=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/e49fe1d4a82742761a690ef539dc061002e420f9/patches/emacs-30/system-appearance.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/1e5c689f5b862934a59f036d8b2156f913a54b89/patches/emacs-30/system-appearance.patch"
         },
-        "version": "e49fe1d4a82742761a690ef539dc061002e420f9"
+        "version": "1e5c689f5b862934a59f036d8b2156f913a54b89"
     },
     "emacs31.fix-ns-x-colors": {
         "cargoLock": null,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "extract": null,
         "name": "emacs31.fix-ns-x-colors",
         "passthru": null,
@@ -402,9 +402,9 @@
             "name": null,
             "sha256": "sha256-nl0+JqjTiNOgALaX1YJ2lkXKk61Ze0ETdE3rpLiai54=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/e49fe1d4a82742761a690ef539dc061002e420f9/patches/emacs-31/fix-ns-x-colors.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/1e5c689f5b862934a59f036d8b2156f913a54b89/patches/emacs-31/fix-ns-x-colors.patch"
         },
-        "version": "e49fe1d4a82742761a690ef539dc061002e420f9"
+        "version": "1e5c689f5b862934a59f036d8b2156f913a54b89"
     },
     "emacs31.ns-mac-input-source": {
         "cargoLock": null,
@@ -423,7 +423,7 @@
     },
     "emacs31.round-undecorated-frame": {
         "cargoLock": null,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "extract": null,
         "name": "emacs31.round-undecorated-frame",
         "passthru": null,
@@ -432,13 +432,13 @@
             "name": null,
             "sha256": "sha256-yUMKHq2B4xOz0od/9vgET7KUQe7MfMQgAFFdfI7GOA8=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/e49fe1d4a82742761a690ef539dc061002e420f9/patches/emacs-31/round-undecorated-frame.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/1e5c689f5b862934a59f036d8b2156f913a54b89/patches/emacs-31/round-undecorated-frame.patch"
         },
-        "version": "e49fe1d4a82742761a690ef539dc061002e420f9"
+        "version": "1e5c689f5b862934a59f036d8b2156f913a54b89"
     },
     "emacs31.system-appearance": {
         "cargoLock": null,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "extract": null,
         "name": "emacs31.system-appearance",
         "passthru": null,
@@ -447,13 +447,13 @@
             "name": null,
             "sha256": "sha256-Uyg1A9te0oh+nXM7qq+A8sgQ5mjngumIvaWFWgsevrQ=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/e49fe1d4a82742761a690ef539dc061002e420f9/patches/emacs-31/system-appearance.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/1e5c689f5b862934a59f036d8b2156f913a54b89/patches/emacs-31/system-appearance.patch"
         },
-        "version": "e49fe1d4a82742761a690ef539dc061002e420f9"
+        "version": "1e5c689f5b862934a59f036d8b2156f913a54b89"
     },
     "emacs32.fix-ns-x-colors": {
         "cargoLock": null,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "extract": null,
         "name": "emacs32.fix-ns-x-colors",
         "passthru": null,
@@ -462,9 +462,9 @@
             "name": null,
             "sha256": "sha256-nl0+JqjTiNOgALaX1YJ2lkXKk61Ze0ETdE3rpLiai54=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/e49fe1d4a82742761a690ef539dc061002e420f9/patches/emacs-31/fix-ns-x-colors.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/1e5c689f5b862934a59f036d8b2156f913a54b89/patches/emacs-31/fix-ns-x-colors.patch"
         },
-        "version": "e49fe1d4a82742761a690ef539dc061002e420f9"
+        "version": "1e5c689f5b862934a59f036d8b2156f913a54b89"
     },
     "emacs32.ns-mac-input-source": {
         "cargoLock": null,
@@ -483,7 +483,7 @@
     },
     "emacs32.round-undecorated-frame": {
         "cargoLock": null,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "extract": null,
         "name": "emacs32.round-undecorated-frame",
         "passthru": null,
@@ -492,13 +492,13 @@
             "name": null,
             "sha256": "sha256-yUMKHq2B4xOz0od/9vgET7KUQe7MfMQgAFFdfI7GOA8=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/e49fe1d4a82742761a690ef539dc061002e420f9/patches/emacs-31/round-undecorated-frame.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/1e5c689f5b862934a59f036d8b2156f913a54b89/patches/emacs-31/round-undecorated-frame.patch"
         },
-        "version": "e49fe1d4a82742761a690ef539dc061002e420f9"
+        "version": "1e5c689f5b862934a59f036d8b2156f913a54b89"
     },
     "emacs32.system-appearance": {
         "cargoLock": null,
-        "date": "2026-12-30",
+        "date": "2027-01-01",
         "extract": null,
         "name": "emacs32.system-appearance",
         "passthru": null,
@@ -507,9 +507,9 @@
             "name": null,
             "sha256": "sha256-Uyg1A9te0oh+nXM7qq+A8sgQ5mjngumIvaWFWgsevrQ=",
             "type": "url",
-            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/e49fe1d4a82742761a690ef539dc061002e420f9/patches/emacs-31/system-appearance.patch"
+            "url": "https://github.com/d12frosted/homebrew-emacs-plus/raw/1e5c689f5b862934a59f036d8b2156f913a54b89/patches/emacs-31/system-appearance.patch"
         },
-        "version": "e49fe1d4a82742761a690ef539dc061002e420f9"
+        "version": "1e5c689f5b862934a59f036d8b2156f913a54b89"
     },
     "emacsclient": {
         "cargoLock": null,
@@ -575,7 +575,7 @@
     },
     "etaf": {
         "cargoLock": null,
-        "date": "20261230",
+        "date": "20270101",
         "extract": null,
         "name": "etaf",
         "passthru": null,
@@ -587,12 +587,12 @@
             "name": null,
             "owner": "emacs-taf",
             "repo": "etaf",
-            "rev": "fdeece16415ae7f86c5d2bc926ad40593949e3aa",
-            "sha256": "sha256-p1z41h4Rob79aceuTCWDojadpUftAhYE5407AygL8EU=",
+            "rev": "983785e698c5088de461389e428726a6ef9bf426",
+            "sha256": "sha256-s6MsbBHGbLn0QOlg6gpzmYvfHNFy6VOctmDP0cRISsM=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "fdeece16415ae7f86c5d2bc926ad40593949e3aa"
+        "version": "983785e698c5088de461389e428726a6ef9bf426"
     },
     "etaf-bili": {
         "cargoLock": null,
@@ -617,7 +617,7 @@
     },
     "etaf-manual": {
         "cargoLock": null,
-        "date": "20261230",
+        "date": "20270102",
         "extract": null,
         "name": "etaf-manual",
         "passthru": null,
@@ -629,16 +629,16 @@
             "name": null,
             "owner": "emacs-taf",
             "repo": "etaf-manual",
-            "rev": "87d5a794f0d9ed4b31178216d915edc7e5932e4f",
-            "sha256": "sha256-DJKV+5qOOqZ4Wz8Kv89T2pvUlbTsntpg3FJCsuv8IDc=",
+            "rev": "766321b314c906208695637a4bc334bec4c11d41",
+            "sha256": "sha256-3j6q4Ejd9lwIYvYayIDFafXMBDWojSPosYLS0bi5/ac=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "87d5a794f0d9ed4b31178216d915edc7e5932e4f"
+        "version": "766321b314c906208695637a4bc334bec4c11d41"
     },
     "etaf-md": {
         "cargoLock": null,
-        "date": "20261229",
+        "date": "20261231",
         "extract": null,
         "name": "etaf-md",
         "passthru": null,
@@ -650,12 +650,12 @@
             "name": null,
             "owner": "emacs-taf",
             "repo": "etaf-md",
-            "rev": "9d9d429d9c2417f8aef013be700697bb53125740",
-            "sha256": "sha256-RvtR8owBKxlxLtXqY7i2gpB/nGNPNYkF4nPjkyZIdCg=",
+            "rev": "5e0cda5fb6ef431f248e2758600b9f5773324218",
+            "sha256": "sha256-8w/RP8i4otJQAK8hRoCpD338IHqSPs0Q740TN4OVQ3w=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "9d9d429d9c2417f8aef013be700697bb53125740"
+        "version": "5e0cda5fb6ef431f248e2758600b9f5773324218"
     },
     "etaf-org": {
         "cargoLock": null,
@@ -786,7 +786,7 @@
     "fav": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-yvWyj9VaePSdtpxmTp3eUNiZPyZ4AxqR3N56BHuRhD8=/Cargo.lock",
+                "sha256-dwNfQC2Zdhw+nFC4zImYbcMRe6O8AFzvIzZK1j2Pqeo=/Cargo.lock",
                 {}
             ]
         },
@@ -802,12 +802,12 @@
             "name": null,
             "owner": "kingwingfly",
             "repo": "fav",
-            "rev": "v1.4.0",
-            "sha256": "sha256-yvWyj9VaePSdtpxmTp3eUNiZPyZ4AxqR3N56BHuRhD8=",
+            "rev": "v1.5.0",
+            "sha256": "sha256-dwNfQC2Zdhw+nFC4zImYbcMRe6O8AFzvIzZK1j2Pqeo=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.4.0"
+        "version": "v1.5.0"
     },
     "fisher": {
         "cargoLock": null,
@@ -917,7 +917,7 @@
     "jcode": {
         "cargoLock": {
             "Cargo.lock": [
-                "sha256-8NuuVKUUTILNPFH07JwHOgO2mI5R3n6rYpMqksokF9c=/Cargo.lock",
+                "sha256-_ay_jPqPHqvZyUBig6FCvwaGJNr8O0kYHGO+Ty_TkSE=/Cargo.lock",
                 {
                     "agentgrep-0.2.0": "sha256-VkaxpDAH2Pbtplrw+QnyqAauQKeGZ7hYe87G5W3kjGs="
                 }
@@ -935,12 +935,12 @@
             "name": null,
             "owner": "1jehuang",
             "repo": "jcode",
-            "rev": "v1.12.0",
-            "sha256": "sha256-8NuuVKUUTILNPFH07JwHOgO2mI5R3n6rYpMqksokF9c=",
+            "rev": "v1.12.3",
+            "sha256": "sha256-/ay/jPqPHqvZyUBig6FCvwaGJNr8O0kYHGO+Ty/TkSE=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "v1.12.0"
+        "version": "v1.12.3"
     },
     "jeejah": {
         "cargoLock": null,
@@ -1315,11 +1315,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-Mrkbi/Uox/eqF9wwDTK9g6TqAbWFQw/Y800aWHGgegE=",
+            "sha256": "sha256-4P9vnpDzOQF2b/DdIci0JkByn7q5U8zSHauD3qrSibs=",
             "type": "url",
-            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.9.2/pragma-sevka-mono.zip"
+            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.10.0/pragma-sevka-mono.zip"
         },
-        "version": "34.9.2"
+        "version": "34.10.0"
     },
     "pragmasevka-nerd": {
         "cargoLock": null,
@@ -1330,11 +1330,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-1otCRquX+NqF0VDjANO8lyAAf8o1ZMVrfBkWw472RSM=",
+            "sha256": "sha256-vACogbY7eLmrGt1+Xy7YcIxpWblE+nMa/Jh6gYUjXlE=",
             "type": "url",
-            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.9.2/pragma-sevka-mono-NF.zip"
+            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.10.0/pragma-sevka-mono-NF.zip"
         },
-        "version": "34.9.2"
+        "version": "34.10.0"
     },
     "pragmasevka-sans": {
         "cargoLock": null,
@@ -1345,11 +1345,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-1snTehcliyeUEoSU4w/juV+UNhWQ93FqO0CH7arSZ20=",
+            "sha256": "sha256-TwDn8+lrA+pAP086d41B4Q879oB/XuqAMOwQs/eWEPI=",
             "type": "url",
-            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.9.2/pragma-sevka-sans.zip"
+            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.10.0/pragma-sevka-sans.zip"
         },
-        "version": "34.9.2"
+        "version": "34.10.0"
     },
     "pragmasevka-sc": {
         "cargoLock": null,
@@ -1360,11 +1360,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-pSJF9pmb/o20gFk7WfKQgJQ3KsbesN7RgDpIEtWghBU=",
+            "sha256": "sha256-0W89+SBjSnwjFzx9sViWw42a2K2unWJDKWnndsdS7b8=",
             "type": "url",
-            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.9.2/PragmaSevka-CN-Regular.ttf"
+            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.10.0/PragmaSevka-CN-Regular.ttf"
         },
-        "version": "34.9.2"
+        "version": "34.10.0"
     },
     "pragmasevka-sc-nf": {
         "cargoLock": null,
@@ -1375,11 +1375,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-FJSbd9Q8kK8h4yPS7w6RjvF73jSUVQsa9NS3to0pTtE=",
+            "sha256": "sha256-VwLlxyxVPoZB4TonMt+EHEIOpeKBFD/TSHjQlchOiik=",
             "type": "url",
-            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.9.2/PragmaSevka-NF-CN-Regular.ttf"
+            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.10.0/PragmaSevka-NF-CN-Regular.ttf"
         },
-        "version": "34.9.2"
+        "version": "34.10.0"
     },
     "pragmasevka-serif": {
         "cargoLock": null,
@@ -1390,15 +1390,15 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-XnvQ4cb9HJgMvmlu6c6k8k64lddM89iC6ewtqhYFRv0=",
+            "sha256": "sha256-CUVBfqTNFnmKrnAUKWuhohLFH5stA5+QPl6MIAPutFA=",
             "type": "url",
-            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.9.2/pragma-sevka-serif.zip"
+            "url": "https://github.com/shanyouli/iosevka/releases/download/v34.10.0/pragma-sevka-serif.zip"
         },
-        "version": "34.9.2"
+        "version": "34.10.0"
     },
     "pyfreeproxy": {
         "cargoLock": null,
-        "date": "20261230",
+        "date": "20270101",
         "extract": null,
         "name": "pyfreeproxy",
         "passthru": null,
@@ -1410,12 +1410,12 @@
             "name": null,
             "owner": "CharlesPikachu",
             "repo": "freeproxy",
-            "rev": "6f2ae66ef3c0bd828e067a6e7aea357d0602b96d",
-            "sha256": "sha256-KKm0Qup56qX0g/JZsZ5qC8aGDnDWe7tDr2/wCUynFdQ=",
+            "rev": "682e42c009e0cd4489af28f5bfc899555b2cce76",
+            "sha256": "sha256-FjROL40xunArqQkzcj/G5063BDqwIuoP1Qc7xiI/Xrk=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "6f2ae66ef3c0bd828e067a6e7aea357d0602b96d"
+        "version": "682e42c009e0cd4489af28f5bfc899555b2cce76"
     },
     "rexel": {
         "cargoLock": null,
