@@ -4,7 +4,7 @@
 
 [![Cachix Cache](https://img.shields.io/badge/cachix-shanyouli-blue.svg)](https://shanyouli.cachix.org)
 
-- LAST_MODIFY: 2026-12-31 03:18:45 UTC
+- LAST_MODIFY: 2027-01-02 01:05:09 UTC
 
 
 ## How to use
@@ -78,17 +78,17 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**deeplx**](https://github.com/OwO-Network/DeepLX)||1.3.3|DeepL Free API (No TOKEN required|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.1|Extensible, customizable GNU text editor|
 |[**emacs**](https://www.gnu.org/software/emacs/)||20261204.0|Extensible, customizable GNU text editor|
-|[**egaf**](https://github.com/emacs-gfx/egaf)||9.9.20261230|Emacs Graphical Application Framework over EGFX|
-|[**egaf-monitor**](https://github.com/emacs-gfx/egaf-monitor)||9.9.20261230|Cross-host native GPU Activity Monitor and docked sidebar for GNU Emacs built on EGAF|
-|[**egfx**](https://github.com/emacs-gfx/egfx)||9.9.20261230|Hardware-accelerated canvas and native container host for Emacs|
-|[**egfx-browser**](https://github.com/emacs-gfx/egfx-browser)||9.9.20261230|Native OS WebView browser embedded inside GNU Emacs|
+|[**egaf**](https://github.com/emacs-gfx/egaf)||9.9.20270101|Emacs Graphical Application Framework over EGFX|
+|[**egaf-monitor**](https://github.com/emacs-gfx/egaf-monitor)||9.9.20261231|Cross-host native GPU Activity Monitor and docked sidebar for GNU Emacs built on EGAF|
+|[**egfx**](https://github.com/emacs-gfx/egfx)||9.9.20270101|Hardware-accelerated canvas and native container host for Emacs|
+|[**egfx-browser**](https://github.com/emacs-gfx/egfx-browser)||9.9.20270101|Native OS WebView browser embedded inside GNU Emacs|
 |[**elog**](https://github.com/Kinneyzhang/elog)||9.9.20251217|A powerful logging system for Emacs Lisp inspired by Log4j, Winston and loguru|
 |[**emt**](https://github.com/LuciusChen/emt)||0.12.3|Han word boundaries for Emacs via jieba-rs|
 |[**emureader**](https://codeberg.org/MonadicSheep/emureader)||0.4.1|An all-in-one document reader for all formats in Emacs, backed by MuPDF|
 |[**emacs-packages-etaf**](https://github.com/emacs-taf/etaf)|||ETAF framework and bundled packages|
 |[**etaf-bili**](https://github.com/emacs-taf/etaf-bili)||9.9.20261226|Bilibili client built with ETAF|
-|[**etaf-manual**](https://github.com/emacs-taf/etaf-manual)||9.9.20261230|Bilingual reference manual for the Emacs Text Application Framework|
-|[**etaf-md**](https://github.com/emacs-taf/etaf-md)||9.9.20261229|Modern Markdown reading view and living-document renderer built on ETAF|
+|[**etaf-manual**](https://github.com/emacs-taf/etaf-manual)||9.9.20270102|Bilingual reference manual for the Emacs Text Application Framework|
+|[**etaf-md**](https://github.com/emacs-taf/etaf-md)||9.9.20261231|Modern Markdown reading view and living-document renderer built on ETAF|
 |[**etaf-org**](https://github.com/emacs-taf/etaf-org)||9.9.20261227|Modern Org reading view and living-document engine built on ETAF|
 |[**etaf-pi**](https://github.com/emacs-taf/etaf-pi)||9.9.20261022|Pi agent client for Emacs with streamed conversations and tool output|
 |[**etaf-reader**](https://github.com/emacs-taf/etaf-reader)||9.9.20261228|Local ebook reader for Emacs built on ETAF|
@@ -99,10 +99,10 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**rexel**](https://github.com/dakra/rexel)||0.8.0|Rex multiplexer client for Emacs, built on Ghostel|
 |[**emacs**](https://www.gnu.org/software/emacs/)||31.2-rc1|Extensible, customizable GNU text editor|
 |[**emt-module**](https://github.com/LuciusChen/emt)||0.12.3|Rust dynamic module for the emt Emacs package|
-|[**fav**](https://github.com/kingwingfly/fav)||1.4.0|Back up your favorite bilibili resources with CLI|
+|[**fav**](https://github.com/kingwingfly/fav)||1.5.0|Back up your favorite bilibili resources with CLI|
 |[**fisher**](https://github.com/jorgebucaran/fisher)||5.0.0|A plugin manager for Fish|
 |[**flexfox**](https://github.com/yuuqilin/FlexFox)||7.1.3|Firefox Chrome css|
-|[**jcode**](https://github.com/1jehuang/jcode)||1.12.0|Coding Agent Harness|
+|[**jcode**](https://github.com/1jehuang/jcode)||1.12.3|Coding Agent Harness|
 |[**antifennel**](https://git.sr.ht/~technomancy/antifennel)||20260926|Turn Lua code into Fennel code|
 |[**jeejah**](https://gitlab.com/technomancy/jeejah)||0.3.2-1|An nREPL server|
 |[**manix**](https://github.com/kaii-zen/manix/tree/master)||20210728|A fast CLI documentation searcher for Nix|
@@ -117,12 +117,12 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |[**mtranserver**](https://github.com/xxnuo/MTranServer)||5.7.1|Offline translation model server|
 |[**nix-index**](None)|||None|
 |[**nu-lint**](https://github.com/wvhulle/nu-lint)||20261220|Linter for Nu shell scripts that helpfully suggests improvements|
-|[**pragmasevka**](https://github.com/shanyouli/iosevka)||34.9.2|我的自定义 iosvake|
-|[**pragmasevka-nerd**](https://github.com/shanyouli/iosevka)||34.9.2|我的自定义 iosvake|
-|[**pragmasevka-sans**](https://github.com/shanyouli/iosevka)||34.9.2|我的自定义 iosvake|
-|[**pragmasevka-sc**](https://github.com/shanyouli/iosevka)||34.9.2|我的自定义 iosvake, 使用 LXGW-wenKai 作为中文字体|
-|[**pragmasevka-sc-nf**](https://github.com/shanyouli/iosevka)||34.9.2|我的自定义 iosvake, 使用 LXGW-wenKai 作为中文字体|
-|[**pragmasevka-serif**](https://github.com/shanyouli/iosevka)||34.9.2|我的自定义 iosvake|
+|[**pragmasevka**](https://github.com/shanyouli/iosevka)||34.10.0|我的自定义 iosvake|
+|[**pragmasevka-nerd**](https://github.com/shanyouli/iosevka)||34.10.0|我的自定义 iosvake|
+|[**pragmasevka-sans**](https://github.com/shanyouli/iosevka)||34.10.0|我的自定义 iosvake|
+|[**pragmasevka-sc**](https://github.com/shanyouli/iosevka)||34.10.0|我的自定义 iosvake, 使用 LXGW-wenKai 作为中文字体|
+|[**pragmasevka-sc-nf**](https://github.com/shanyouli/iosevka)||34.10.0|我的自定义 iosvake, 使用 LXGW-wenKai 作为中文字体|
+|[**pragmasevka-serif**](https://github.com/shanyouli/iosevka)||34.10.0|我的自定义 iosvake|
 |[**rime-frost**](https://github.com/gaboolic/rime-frost)||1.0.6|Rime 配置:白霜拼音|
 |[**rime-ice**](https://dvel.me/posts/rime-ice/)||9.9.20261223|Rime 配置:雾凇拼音|
 |[**sarasa-term**](https://github.com/laishulu/Sarasa-Term-SC-Nerd)||2.3.1|中英文宽度完美 2:1 字体|
@@ -191,7 +191,7 @@ Currently builds on **aarch64-darwin**, **aarch64-linux** and **x86_64-linux**, 
 |:---|:---|:---|:---|
 |[**alive-progress**](None)||3.3.0|None|
 |[**musicdl**](https://github.com/CharlesPikachu/musicdl)||20261230|A lightweight music downloader written in pure python.|
-|[**pyfreeproxy**](https://github.com/CharlesPikachu/freeproxy)||20261230|FreeProxy: Collecting free proxies from internet|
+|[**pyfreeproxy**](https://github.com/CharlesPikachu/freeproxy)||20270101|FreeProxy: Collecting free proxies from internet|
 |[**sd**](None)||20261208|My system command line|
 |[**websocket-bridge-python**](None)||0.0.2|None|
 </details>
